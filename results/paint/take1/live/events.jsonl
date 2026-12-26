@@ -1,0 +1,4 @@
+{"event": "pass", "lane": "lane1", "t": 2.417, "start": 0.417, "tickets": 1, "people": 1, "children": 0, "extra": 0, "text": "1 ticket, 1 person"}
+{"event": "mismatch", "lane": "lane2", "t": 3.75, "start": 2.25, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+{"event": "pass", "lane": "lane2", "t": 4.917, "start": 2.25, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+{"event": "pass", "lane": "lane1", "t": 7.0, "start": 4.417, "tickets": 2, "people": 2, "children": 0, "extra": 0, "text": "2 tickets, 2 people"}

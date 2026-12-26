@@ -1,0 +1,4 @@
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+INFO: Initialized TensorFlow Lite runtime.
+VERBOSE: Replacing 293 out of 293 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.

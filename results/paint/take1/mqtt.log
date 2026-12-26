@@ -1,0 +1,10 @@
+faregate/counts [{"hour": 0, "lane": "lane1", "tickets": 3, "people": 6, "extra": 3, "wrong_way": 0, "passes": 3}, {"hour": 0, "lane": "lane2", "tickets": 3, "people": 6, "extra": 3, "wrong_way": 0, "passes": 3}, {"hour": 0, "lane": "lane3", "tickets": 3, "people": 6, "extra": 3, "wrong_way": 0, "passes": 3}]
+faregate/tap {"lane": "lane1"}
+faregate/tap {"lane": "lane2"}
+faregate/event {"event": "pass", "lane": "lane1", "t": 2.417, "start": 0.417, "tickets": 1, "people": 1, "children": 0, "extra": 0, "text": "1 ticket, 1 person"}
+faregate/event {"event": "mismatch", "lane": "lane2", "t": 3.75, "start": 2.25, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+faregate/tap {"lane": "lane1"}
+faregate/event {"event": "pass", "lane": "lane2", "t": 4.917, "start": 2.25, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+faregate/tap {"lane": "lane1"}
+faregate/event {"event": "pass", "lane": "lane1", "t": 7.0, "start": 4.417, "tickets": 2, "people": 2, "children": 0, "extra": 0, "text": "2 tickets, 2 people"}
+faregate/counts [{"hour": 0, "lane": "lane1", "tickets": 3, "people": 3, "extra": 0, "wrong_way": 0, "passes": 2}, {"hour": 0, "lane": "lane2", "tickets": 1, "people": 2, "extra": 1, "wrong_way": 0, "passes": 1}]

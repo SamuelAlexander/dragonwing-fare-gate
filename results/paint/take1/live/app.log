@@ -1,0 +1,11 @@
+caps: neural-network/tensors, type=(string)FLOAT32, dimensions=(int)< < (int)1, (int)4, (int)80, (int)80 >, < (int)1, (int)4, (int)80, (int)80 >, < (int)1, (int)4, (int)40, (int)40 >, < (int)1, (int)4, (int)40, (int)40 >, < (int)1, (int)4, (int)20, (int)20 >, < (int)1, (int)4, (int)20, (int)20 > >, rate=(fraction)12/1
+   2.42 s  pass: 1 ticket, 1 person (lane1)
+   3.75 s  mismatch: 1 ticket, 2 people (lane2)
+   4.92 s  pass: 1 ticket, 2 people (lane2)
+   7.00 s  pass: 2 tickets, 2 people (lane1)
+samples/painted/clip.mp4: 96 frames in 9.03 s, first-frame setup included; Python 2.2 ms a frame; errors 0
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+Sat Dec 26 2026 12:52:55.567709: Initilized EGL display version: 1.5
+Sat Dec 26 2026 12:52:55.601817: WARNING: Non-GPU dev. Using default alignment of 128
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc

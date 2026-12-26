@@ -11,9 +11,9 @@ A camera counts heads, the gate counts tickets, and the app speaks up when they 
 **No board yet?** Step 1 replays my board run on any computer with Python 3  
 **Repository:** https://github.com/SamuelAlexander/dragonwing-fare-gate
 
-![A gate opens for one ticket. A man walks through and a second man follows close behind him. Two big counters read Ticket 1 and People 2, and the 2 turns red. Then the view widens to three gates, where a woman with a backpack, a man with a suitcase and two passengers with two tickets walk through and nothing is flagged](images/hero.gif)
+![A station gate seen from behind and above. A man taps and walks through lane 1, and its card turns green: 1 ticket, 1 person. A woman taps at lane 2 and a man walks through right behind her. The lane turns red: 1 ticket, 2 people. Then two people go through lane 1 close together, both have tapped, and the card turns green again: 2 tickets, 2 people](images/hero.gif)
 
-*A rendered scene, staged for the video and slowed to about half speed, with the head boxes and counts from my board. In the 183 pictures checked, 775 of 783 boxes sit on a head. I left the wrong ones in, though most fall outside this crop. Heads without a box aren't in that count: the second man briefly has none at the gate.*
+*The app at work on the IQ-9075: the head boxes, the counts and the alert are its own output on this clip. The clip itself is AI-generated and shown at half speed, and the tickets are simulated. It shows how the app works; it isn't a test result.*
 
 You have probably seen people slip through a fare gate, whether intentionally or by accident. The gate can't tell, because it counts tickets, not people.
 
@@ -30,6 +30,12 @@ Two things are still open: I haven't tested close pairs of real people from this
 ## How it works
 
 ![The pipeline in three panels. Left, a recorded clip of three gates and the ticket readers, which send a message over MQTT. Middle, the Dragonwing IQ-9075: decode on the video codec, resize on the GPU, find heads on the NPU, then counter.py follows each head over the line and gates.py matches heads to tickets. Right, gate staff get a red alert, 1 ticket, 2 people, and hourly counts per gate](images/how-it-works.png)
+
+This is what the head model makes of the moment that matters, with two people about 0.6 m apart:
+
+![The camera picture lifts into a row of layers: the picture, a dark map with a few bright cells where the model sees a head, and two cut-out heads with their scores, 0.91 and 0.90, both far above the 0.35 that is needed](images/two-heads.gif)
+
+*The model's own scores from the board, for the AI-generated clip at the top, stopped just before the pair reaches the line. Their bodies overlap, but there are still two separate heads.*
 
 Three choices do most of the work:
 
@@ -116,7 +122,7 @@ Use 2.1.0: it's the image I tested with. The `latest` tag moved to 2.2.0 on 23 D
 ./scripts/run_sample.sh two-on-one-ticket
 ```
 
-You get the events from Step 1, now from the video. My board took 1.88 s for the 170 frames, first-frame setup included.
+You get the events from Step 1, now from the video. My board took 1.88 s for the 170 frames, first-frame setup included. Over the 8 s clip from the top looped 25 times (2,400 frames, 720 x 720) it managed 212 frames a second. That is reading from a file; the app itself needs 12.
 
 ![Three gates seen from behind. In the middle one two people passed on one ticket and the count is red. In the right one a woman with long hair follows a man and has no head box](results/test/catch-and-miss.jpg)
 
@@ -160,11 +166,17 @@ The hard part is a head that vanishes. A taller person right behind can cover th
 
 `app/gates.py` then compares each lane's heads with its tickets. It waits 0.4 s before raising an alert, because a ticket message can arrive late.
 
+![On the left the pair walks over the line in lane 2. On the right the ticket sits at 2.25 s on a time line, then a head drops in at 2.92 s and another at 3.33 s. The totals read 1 ticket, 2 people, and at 3.75 s the alert comes](images/tickets-and-heads.gif)
+
+*The app's own counts and times for the pair in the AI-generated clip at the top, slowed down. The second head is over the line at 3.33 s, no second ticket comes, and the alert follows at 3.75 s. Both heads get the same sign, because the app compares totals and can't know who paid.*
+
 > **Gotcha:** the counter works in frames, not seconds. Its settings fit video at 12 frames a second. For a faster clip, drop frames to about that rate or change `lost` and `coast` in `app/counter.py`.
 
 ## Does it work?
 
 I wrote down the pass marks and froze the settings before rendering the test scenes ([`results/pass-marks.md`](results/pass-marks.md)), then ran each test once. The 10 backpack passes came later: I set their mark before rendering them, but after the other 50 normal passes had scored 0 false alarms.
+
+The clip at the top is a real run of the app on the IQ-9075, but it isn't a test and counts toward no number below: it is AI-generated, with five made-up people and simulated tickets. In the project's video it is also slowed down, and the station's screens are drawings. The app got every pass right. In a single frame the model took a handbag for a head, but the counter needs four sightings, so nothing was counted.
 
 Three scenes are in `samples/` to replay. The other clips and the renderer aren't in this repository, so you can't repeat the whole test from it. All results are in [`results/test-results.md`](results/test-results.md), the logs in `results/test/`.
 
@@ -231,3 +243,4 @@ In the main test it caught every follower with short hair (30), a ponytail (7), 
 - **Hair labels** in `results/angle/hair-real.*`: made from the [P-DESTRE](https://arxiv.org/abs/2004.02782) drone videos, under their license, CC BY-NC-SA 4.0.
 - **Overhead footage:** Geoerg et al., Forschungszentrum Jülich, [DOI 10.34735/ped.2022.3](https://doi.org/10.34735/ped.2022.3), CC BY 4.0. Everyone in it is a volunteer in an experiment, not a fare evader.
 - **Rendered scenes:** made in Blender with MakeHuman characters. Nobody in them is real.
+- **AI-generated clip:** a video model painted people and a station over my own plain Blender layout (`scripts/paint/gate_scene.py`; the scene tool it uses is not in this repository). Nobody in it is real either.

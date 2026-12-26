@@ -24,3 +24,4 @@ models/*.onnx
 # app output on the board
 runs/
 images/src/assets/board-photo.jpg
+scripts/explainer/local.env

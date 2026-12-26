@@ -90,3 +90,21 @@ two people in a row whose heads are 0.6 m apart or less when the second one cros
 ![Volunteers with colored caps seen from straight above, with rings on the heads the model did not find](real/overhead-miss.jpg)
 
 *The worst frame of run 3PM050, not a typical one (`scripts/real_picture.py`).*
+
+## The AI-generated clip (26 Dec 2026): a demo, not a test
+Eight seconds, five made-up people, painted by a video model over a plain layout of ours (`scripts/paint/gate_scene.py`). It shows how the app works and counts toward no accuracy number. The app, its model and its settings are the frozen ones.
+**The tickets are simulated.** A tap is sent when the hand is seen on the reader; those times were read by eye before the app ran on the clip.
+
+| Pass | Tickets | People | Alert |
+|---|---|---|---|
+| Lane 1, a man alone | 1 | 1 | none |
+| Lane 2, two people close together, on the same ticket | 1 | 2 | at 3.75 s, 0.42 s after the second head crossed |
+| Lane 1, two people close together, both tapped | 2 | 2 | none |
+
+- All 96 frames arrived, on the IQ-9075 through IMSDK (`results/paint/take1/scored.log`). A second run, live over MQTT, gave the same events (`live.log`, `mqtt.log`).
+- Speed: the clip 25 times over, 2,400 frames in 11.32 s, first-frame setup included. That is 212 frames a second, read from a file (`speed.log`).
+- **A wrong head:** in one frame, at 3.42 s, the model took the woman's handbag for a head, with a score of 0.83. The counter needs four sightings, so it wasn't counted.
+- The film and the GIFs draw a box once the app has seen a head four times. The clip is slowed down, so pictures between frames are computed, boxes are averaged over three app frames, and a head missed for a single frame keeps its box. Counts, scores, times and alerts are never smoothed (`scripts/explainer/film.py`).
+- The green card is the film's own sign: tickets and people match and 0.4 s went by since the last head. The app's own `pass` message comes later, once the lane is quiet, at 2.42 s and 7.00 s.
+- The film shows the live run. There the tap of lane 2, made at 2.04 s, reached the app at 2.25 s. The scored run used the saved tap times.
+- The first line of `mqtt.log` holds the counts of an earlier run, on three lanes. The broker keeps the last message and sends it to every new listener. The counts of this clip are the last line.

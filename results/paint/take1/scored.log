@@ -1,0 +1,6 @@
+7dc4200443998d40ef29aa138fba19e9  models/heads_w8a8_6out.tflite
+   2.42 s  pass: 1 ticket, 1 person (lane1)
+   3.75 s  mismatch: 1 ticket, 2 people (lane2)
+   4.92 s  pass: 1 ticket, 2 people (lane2)
+   7.00 s  pass: 2 tickets, 2 people (lane1)
+samples/painted/clip.mp4: 96 frames in 1.53 s, first-frame setup included; Python 2.0 ms a frame; errors 0

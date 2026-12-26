@@ -32,10 +32,9 @@ w14	14 of 17	measured	results/test/hair-twins.log	caught 17 against 14	scripts/h
 lb85	85 %	derived	results/test/pairs-heads_imsdk.log	-	bob 6 of 6 and long 5 of 7: 11 of 13
 cm17	17 cm	measured	results/angle/height.log	(sd) 17 cm	scripts/height_check.py
 px	640 frame	config	scripts/draw.py	DET, HOLD = 1080, 640	detection size
-fb	775 of 783	measured	results/film-boxes.log	775 of 783	scripts/film_boxes.py on the video's scene: boxes on a head, by the renderer's masks; staged, no test
 g25	7 of 9	measured	results/test/gap-25-heads_imsdk.log	pairs right 7 of 9	scripts/score_app.py, touching (0.25 m)
 g30	6 of 9	measured	results/test/gap-30-heads_imsdk.log	pairs right 6 of 9	scripts/score_app.py, 0.3 m apart
-vid	22.4 s	config	scripts/film.py	22.4 s	the length of the video: the sum of SHOTS
+vid	30 s	derived	scripts/explainer/film.py	-	the length of the film: the sum of S
 x31	3.1 people	measured	results/real/all.log	3.1 per 100	scripts/score_real.py over all 100 runs
 5of7	5 of 7	measured	results/test/pairs-heads_imsdk.log	long01: 5 of 7	scripts/score_app.py
 11of13	11 of 13	derived	results/test/pairs-heads_imsdk.log	-	bob 6 of 6 and long 5 of 7
@@ -46,3 +45,14 @@ al25	7 alerts	measured	results/test/gap-25-heads_imsdk.log	alarms 7	scripts/scor
 gap25	0.25 m	config	scripts/make_specs.py	0.4, 0.3 and 0.25 m	gap test
 m90	90 %	config	results/pass-marks.md	90 % of pairs counted as two	the mark for G2b
 close	0.6 m	config	results/pass-marks.md	0.6 m apart or less	what a close pair is in G2b
+s91	0.91	derived	results/paint/take1/live/heads.jsonl	-	frame 33 (2.75 s), the front head, 0.907 rounded
+s90	0.90	derived	results/paint/take1/live/heads.jsonl	-	frame 33 (2.75 s), the head behind, 0.895 rounded
+s35	0.35	config	app/counter.py	enter: float = 0.35	the score a head needs
+fr	2,400 frames	measured	results/paint/take1/speed.log	2400 frames	scripts/paint/board_run.sh, the clip 25 times over
+fps	212 frames	derived	results/paint/take1/speed.log	-	2400 / 11.32 s, rounded down
+tap2	2.25 s	measured	results/paint/take1/live/events.jsonl	"start": 2.25	when the tap of lane 2 reached the app
+c1	2.92 s	derived	results/paint/take1/trace.json	-	first crossing in lane 2, 2.917
+c2	3.33 s	derived	results/paint/take1/trace.json	-	second crossing in lane 2, 3.333
+al	3.75 s	measured	results/paint/take1/scored.log	3.75 s  mismatch	scripts/paint/board_run.sh, the only alert
+x25	25 times	config	scripts/paint/board_run.sh	the clip 25 times over	the speed run
+len8	8 s	derived	results/paint/take1/trace.json	-	the AI-generated clip: 96 frames at 12 a second
