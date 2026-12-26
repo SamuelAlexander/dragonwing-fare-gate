@@ -1,0 +1,68 @@
+== mix-40 heads_npu
+mix-40: 9 tickets, 18 people, counted 18, alarms 9, wrong way 0
+heads_npu: pairs right 9 of 9 (100 %)
+mix-40 short hair: 15 people, 410 heads, seen at 0.1: 96 %, 0.2: 96 %, 0.35: 95 %, 0.5: 93 %
+mix-40 long hair: 3 people, 80 heads, seen at 0.1: 64 %, 0.2: 57 %, 0.35: 54 %, 0.5: 50 %
+mix-40: detected center off by 0.1, -4.6 px, width 1.04 of the assumed 0.26 m; false heads over 0.35: 3 in 168 frames
+  least seen: b1 30 %, b7 32 %, b3 44 %, b4 79 %, a0 82 %, a1 100 %
+== mix-40 fuse_npu
+mix-40: 9 tickets, 18 people, counted 18, alarms 9, wrong way 0
+fuse_npu: pairs right 9 of 9 (100 %)
+mix-40 short hair: 15 people, 410 heads, seen at 0.1: 96 %, 0.2: 96 %, 0.35: 95 %, 0.5: 94 %
+mix-40 long hair: 3 people, 80 heads, seen at 0.1: 64 %, 0.2: 59 %, 0.35: 57 %, 0.5: 54 %
+mix-40: detected center off by 0.2, -4.6 px, width 1.03 of the assumed 0.26 m; false heads over 0.35: 13 in 168 frames
+  least seen: b1 35 %, b7 36 %, b3 44 %, b4 79 %, a0 89 %, a5 100 %
+== cam-40 heads_npu
+  wrong: {'scene': 'cam-40', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+  wrong: {'scene': 'cam-40', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'b4'}
+cam-40: 9 tickets, 18 people, counted 16, alarms 7, wrong way 0
+heads_npu: pairs right 7 of 9 (78 %)
+cam-40 short hair: 8 people, 222 heads, seen at 0.1: 100 %, 0.2: 100 %, 0.35: 100 %, 0.5: 99 %
+cam-40 long hair: 10 people, 268 heads, seen at 0.1: 73 %, 0.2: 67 %, 0.35: 62 %, 0.5: 59 %
+cam-40: detected center off by -0.1, -0.2 px, width 1.03 of the assumed 0.26 m; false heads over 0.35: 8 in 168 frames
+  least seen: b1 0 %, b4 3 %, b7 44 %, b3 56 %, b6 68 %, a8 69 %
+== cam-40 fuse_npu
+  wrong: {'scene': 'cam-40', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+  wrong: {'scene': 'cam-40', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'b4'}
+cam-40: 9 tickets, 18 people, counted 16, alarms 7, wrong way 0
+fuse_npu: pairs right 7 of 9 (78 %)
+cam-40 short hair: 8 people, 222 heads, seen at 0.1: 100 %, 0.2: 100 %, 0.35: 100 %, 0.5: 99 %
+cam-40 long hair: 10 people, 268 heads, seen at 0.1: 75 %, 0.2: 70 %, 0.35: 67 %, 0.5: 63 %
+cam-40: detected center off by -0.1, -0.1 px, width 1.03 of the assumed 0.26 m; false heads over 0.35: 28 in 168 frames
+  least seen: b4 3 %, b1 4 %, b3 56 %, b7 60 %, a8 79 %, b6 82 %
+== cam-40f heads_npu
+cam-40f: 9 tickets, 18 people, counted 18, alarms 9, wrong way 0
+heads_npu: pairs right 9 of 9 (100 %)
+cam-40f short hair: 8 people, 222 heads, seen at 0.1: 100 %, 0.2: 100 %, 0.35: 100 %, 0.5: 100 %
+cam-40f long hair: 10 people, 266 heads, seen at 0.1: 97 %, 0.2: 97 %, 0.35: 95 %, 0.5: 93 %
+cam-40f: detected center off by -0.8, -3.3 px, width 1.02 of the assumed 0.26 m; false heads over 0.35: 8 in 168 frames
+  least seen: a4 76 %, a1 87 %, a0 93 %, b1 96 %, b5 100 %, b7 100 %
+== cam-40f fuse_npu
+cam-40f: 9 tickets, 18 people, counted 18, alarms 9, wrong way 0
+fuse_npu: pairs right 9 of 9 (100 %)
+cam-40f short hair: 8 people, 222 heads, seen at 0.1: 100 %, 0.2: 100 %, 0.35: 100 %, 0.5: 100 %
+cam-40f long hair: 10 people, 266 heads, seen at 0.1: 97 %, 0.2: 97 %, 0.35: 96 %, 0.5: 94 %
+cam-40f: detected center off by -0.8, -3.3 px, width 1.02 of the assumed 0.26 m; false heads over 0.35: 25 in 168 frames
+  least seen: a4 76 %, a0 93 %, b1 96 %, a2 100 %, b7 100 %, b5 100 %
+== mix-54 heads_npu
+  wrong: {'scene': 'mix-54', 'pass': 'a3', 'lane': 'lane1', 't': 6.69, 'true': 2, 'counted': 1, 'missed': 'b3'}
+  wrong: {'scene': 'mix-54', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+  wrong: {'scene': 'mix-54', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'b4'}
+  wrong: {'scene': 'mix-54', 'pass': 'a7', 'lane': 'lane2', 't': 10.14, 'true': 2, 'counted': 1, 'missed': 'b7'}
+mix-54: 9 tickets, 18 people, counted 14, alarms 5, wrong way 0
+heads_npu: pairs right 5 of 9 (56 %)
+mix-54 short hair: 15 people, 410 heads, seen at 0.1: 91 %, 0.2: 90 %, 0.35: 89 %, 0.5: 89 %
+mix-54 long hair: 3 people, 80 heads, seen at 0.1: 38 %, 0.2: 35 %, 0.35: 29 %, 0.5: 26 %
+mix-54: detected center off by 0.3, -2.9 px, width 1.09 of the assumed 0.26 m; false heads over 0.35: 13 in 168 frames
+  least seen: b3 0 %, b7 4 %, b1 17 %, b4 34 %, a0 79 %, b8 90 %
+== mix-54 fuse_npu
+  wrong: {'scene': 'mix-54', 'pass': 'a3', 'lane': 'lane1', 't': 6.69, 'true': 2, 'counted': 1, 'missed': 'b3'}
+  wrong: {'scene': 'mix-54', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+  wrong: {'scene': 'mix-54', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'b4'}
+  wrong: {'scene': 'mix-54', 'pass': 'a7', 'lane': 'lane2', 't': 10.14, 'true': 2, 'counted': 1, 'missed': 'b7'}
+mix-54: 9 tickets, 18 people, counted 14, alarms 5, wrong way 0
+fuse_npu: pairs right 5 of 9 (56 %)
+mix-54 short hair: 15 people, 410 heads, seen at 0.1: 91 %, 0.2: 90 %, 0.35: 89 %, 0.5: 89 %
+mix-54 long hair: 3 people, 80 heads, seen at 0.1: 38 %, 0.2: 35 %, 0.35: 30 %, 0.5: 28 %
+mix-54: detected center off by 0.3, -2.9 px, width 1.09 of the assumed 0.26 m; false heads over 0.35: 59 in 168 frames
+  least seen: b3 0 %, b7 8 %, b1 17 %, b4 34 %, a0 79 %, b8 90 %

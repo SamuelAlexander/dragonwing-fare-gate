@@ -1,0 +1,4 @@
+  pairs 0-0.4 m: 11 of 39
+  pairs 0.4-0.5 m: 42 of 121
+  pairs 0.5-0.6 m: 58 of 154
+heads_npu: 833 true, 579 counted, 275 missed, 21 extra (2.5 per 100), close pairs 111 of 314 (35 %)

@@ -1,0 +1,60 @@
+pairs: hair, passes, caught, alerts
+  bob01          6   6   6
+  braid01        4   4   4
+  long01         7   5   5
+  ponytail01     7   7   7
+  short (men)   30  30  30
+long: hair, passes, caught, alerts
+  long01        24  20  20
+  short (men)   30  30  30
+followers with long loose hair, darkest back first:
+  long-e   b1 female_casualsuit01      top 0.03 0.10 0.05  hair  33 back   5 seen  1 of 12 MISSED
+  long-e   b7 female_elegantsuit01     top 0.75 0.75 0.72  hair  34 back   6 seen  0 of 12 MISSED
+  long-b   b5 female_casualsuit01      top 0.03 0.03 0.03  hair  32 back   8 seen  0 of 12 MISSED
+  long-f   b1 female_casualsuit01      top 0.03 0.05 0.14  hair  38 back   8 seen  8 of 12 caught
+  long-g   b1 female_casualsuit01      top 0.03 0.03 0.03  hair  41 back   8 seen  8 of 12 caught
+  pairs-d  b2 female_elegantsuit01     top 0.03 0.03 0.03  hair  39 back   9 seen  0 of 12 MISSED
+  pairs-e  b3 female_casualsuit01      top 0.03 0.03 0.03  hair  40 back   9 seen  7 of 12 caught
+  long-d   b2 female_elegantsuit01     top 0.03 0.03 0.03  hair  38 back   9 seen  0 of 12 MISSED
+  long-e   b3 female_casualsuit01      top 0.03 0.03 0.03  hair  40 back   9 seen  6 of 12 caught
+  long-f   b8 female_elegantsuit01     top 0.03 0.03 0.03  hair  40 back   9 seen  4 of 12 caught
+  long-g   b3 female_casualsuit01      top 0.20 0.03 0.04  hair  31 back   9 seen  5 of 12 caught
+  long-f   b6 female_elegantsuit01     top 0.08 0.08 0.09  hair  37 back  10 seen  5 of 12 caught
+  long-f   b2 female_elegantsuit01     top 0.12 0.13 0.05  hair  30 back  11 seen  2 of 12 caught
+  pairs-b  b7 female_casualsuit01      top 0.28 0.42 0.62  hair  42 back  12 seen  5 of 12 caught
+  long-b   b7 female_casualsuit01      top 0.28 0.42 0.62  hair  40 back  12 seen  6 of 12 caught
+  long-d   b3 female_casualsuit01      top 0.08 0.08 0.09  hair  38 back  12 seen 10 of 12 caught
+  long-d   b6 female_casualsuit01      top 0.03 0.05 0.14  hair  39 back  13 seen  9 of 12 caught
+  long-e   b8 female_casualsuit01      top 0.08 0.08 0.09  hair  36 back  13 seen  3 of 12 caught
+  long-g   b8 female_elegantsuit01     top 0.12 0.13 0.05  hair  35 back  13 seen  1 of 12 caught
+  pairs-f  b5 female_elegantsuit01     top 0.03 0.05 0.14  hair  44 back  15 seen  4 of 12 caught
+  long-e   b2 female_elegantsuit01     top 0.20 0.03 0.04  hair  41 back  15 seen  6 of 12 caught
+  long-f   b5 female_elegantsuit01     top 0.03 0.05 0.14  hair  44 back  15 seen  4 of 12 caught
+  pairs-f  b0 female_elegantsuit01     top 0.75 0.75 0.72  hair  32 back  16 seen  8 of 12 caught
+  long-c   b3 female_elegantsuit01     top 0.12 0.13 0.05  hair  41 back  16 seen  7 of 12 caught
+  long-f   b0 female_elegantsuit01     top 0.75 0.75 0.72  hair  32 back  16 seen  9 of 12 caught
+  long-e   b5 female_casualsuit01      top 0.28 0.42 0.62  hair  37 back  17 seen  3 of 12 caught
+  pairs-e  b0 female_elegantsuit01     top 0.47 0.38 0.26  hair  40 back  18 seen  6 of 12 caught
+  long-e   b0 female_elegantsuit01     top 0.47 0.38 0.26  hair  40 back  18 seen  6 of 12 caught
+  pairs-e  b6 female_elegantsuit01     top 0.38 0.38 0.38  hair  43 back  19 seen  1 of 12 MISSED
+  long-e   b6 female_elegantsuit01     top 0.38 0.38 0.38  hair  43 back  19 seen  5 of 12 caught
+  long-c   b6 female_casualsuit01      top 0.75 0.75 0.72  hair  39 back  25 seen 10 of 12 caught
+the other women, darkest back first:
+  pairs-f  b8 ponytail01 female_elegantsuit01     top 0.03 0.03 0.03  hair  43 back  15 seen 12 of 12 caught
+  pairs-b  b5 bob01      female_casualsuit01      top 0.03 0.03 0.03  hair  31 back  17 seen  9 of 12 caught
+  pairs-g  b1 ponytail01 female_casualsuit01      top 0.03 0.03 0.03  hair  45 back  17 seen 12 of 12 caught
+  pairs-e  b2 braid01    female_elegantsuit01     top 0.20 0.03 0.04  hair  30 back  24 seen 12 of 12 caught
+  pairs-f  b1 ponytail01 female_casualsuit01      top 0.03 0.05 0.14  hair  44 back  24 seen 12 of 12 caught
+  pairs-f  b6 bob01      female_elegantsuit01     top 0.08 0.08 0.09  hair  34 back  29 seen 12 of 12 caught
+  pairs-d  b6 bob01      female_casualsuit01      top 0.03 0.05 0.14  hair  33 back  30 seen 12 of 12 caught
+  pairs-e  b8 braid01    female_casualsuit01      top 0.08 0.08 0.09  hair  29 back  31 seen  9 of 12 caught
+  pairs-g  b8 braid01    female_elegantsuit01     top 0.12 0.13 0.05  hair  27 back  31 seen 11 of 12 caught
+  pairs-f  b2 braid01    female_elegantsuit01     top 0.12 0.13 0.05  hair  27 back  32 seen 12 of 12 caught
+  pairs-e  b1 ponytail01 female_casualsuit01      top 0.03 0.10 0.05  hair  37 back  33 seen 12 of 12 caught
+  pairs-d  b3 ponytail01 female_casualsuit01      top 0.08 0.08 0.09  hair  42 back  34 seen 12 of 12 caught
+  pairs-g  b3 bob01      female_casualsuit01      top 0.20 0.03 0.04  hair  32 back  34 seen 10 of 12 caught
+  pairs-c  b3 bob01      female_elegantsuit01     top 0.12 0.13 0.05  hair  36 back  36 seen 12 of 12 caught
+  pairs-e  b5 bob01      female_casualsuit01      top 0.28 0.42 0.62  hair  32 back  76 seen 12 of 12 caught
+  pairs-c  b6 ponytail01 female_casualsuit01      top 0.75 0.75 0.72  hair  43 back  93 seen 12 of 12 caught
+  pairs-e  b7 ponytail01 female_elegantsuit01     top 0.75 0.75 0.72  hair  39 back  97 seen 12 of 12 caught
+men: 30, back 45 or darker 13, caught 13, seen [6, 9, 11, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]; the others seen [10, 11, 11, 11, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]

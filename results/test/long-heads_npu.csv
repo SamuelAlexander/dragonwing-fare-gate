@@ -1,0 +1,55 @@
+scene,pass,follower_hair,lane,t,true,counted,missed,extra
+long-b,a0,short (men),lane1,3.44,2,2,,0
+long-b,a3,short (men),lane1,6.46,2,2,,0
+long-b,a6,short (men),lane1,9.78,2,2,,0
+long-b,a1,short (men),lane2,4.35,2,2,,0
+long-b,a4,short (men),lane2,7.45,2,2,,0
+long-b,a7,long01,lane2,10.42,2,2,,0
+long-b,a2,short (men),lane3,5.47,2,2,,0
+long-b,a5,long01,lane3,8.39,2,1,b5,0
+long-b,a8,short (men),lane3,11.1,2,2,,0
+long-c,a0,short (men),lane1,3.73,2,2,,0
+long-c,a3,long01,lane1,6.72,2,2,,0
+long-c,a6,long01,lane1,9.44,2,2,,0
+long-c,a1,short (men),lane2,4.57,2,2,,0
+long-c,a4,short (men),lane2,7.25,2,2,,0
+long-c,a7,short (men),lane2,9.97,2,2,,0
+long-c,a2,short (men),lane3,5.14,2,2,,0
+long-c,a5,short (men),lane3,8.19,2,2,,0
+long-c,a8,short (men),lane3,11.25,2,2,,0
+long-d,a0,short (men),lane1,3.43,2,2,,0
+long-d,a3,long01,lane1,6.32,2,2,,0
+long-d,a6,long01,lane1,9.03,2,2,,0
+long-d,a1,short (men),lane2,4.99,2,2,,0
+long-d,a4,short (men),lane2,7.58,2,2,,0
+long-d,a7,short (men),lane2,10.33,2,2,,0
+long-d,a2,long01,lane3,5.5,2,1,b2,0
+long-d,a5,short (men),lane3,7.99,2,2,,0
+long-d,a8,short (men),lane3,11.5,2,2,,0
+long-e,a0,long01,lane1,3.83,2,2,,0
+long-e,a3,long01,lane1,6.33,2,2,,0
+long-e,a6,long01,lane1,9.27,2,2,,0
+long-e,a1,long01,lane2,4.2,2,1,b1,0
+long-e,a4,short (men),lane2,7.3,2,2,,0
+long-e,a7,long01,lane2,10.15,2,1,b7,0
+long-e,a2,long01,lane3,5.58,2,2,,0
+long-e,a5,long01,lane3,8.04,2,2,,0
+long-e,a8,long01,lane3,10.83,2,2,,0
+long-f,a0,long01,lane1,3.33,2,2,,0
+long-f,a3,short (men),lane1,6.42,2,2,,0
+long-f,a6,long01,lane1,9.46,2,2,,0
+long-f,a1,long01,lane2,4.24,2,2,,0
+long-f,a4,short (men),lane2,7.5,2,2,,0
+long-f,a7,short (men),lane2,10.49,2,2,,0
+long-f,a2,long01,lane3,5.11,2,2,,0
+long-f,a5,long01,lane3,8.64,2,2,,0
+long-f,a8,long01,lane3,10.73,2,2,,0
+long-g,a0,short (men),lane1,3.48,2,2,,0
+long-g,a3,long01,lane1,6.81,2,2,,0
+long-g,a6,short (men),lane1,9.27,2,2,,0
+long-g,a1,long01,lane2,4.42,2,2,,0
+long-g,a4,short (men),lane2,7.58,2,2,,0
+long-g,a7,short (men),lane2,10.17,2,2,,0
+long-g,a2,short (men),lane3,5.63,2,2,,0
+long-g,a5,short (men),lane3,8.28,2,2,,0
+long-g,a8,long01,lane3,10.9,2,2,,0

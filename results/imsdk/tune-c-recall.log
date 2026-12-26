@@ -1,0 +1,6 @@
+tune-c leader: 221 heads, seen at 0.1: 98 %, 0.2: 96 %, 0.35: 95 %, 0.5: 95 %
+tune-c follower: 240 heads, seen at 0.1: 90 %, 0.2: 89 %, 0.35: 89 %, 0.5: 89 %
+tune-c short hair: 16 people, 409 heads, seen at 0.1: 94 %, 0.2: 93 %, 0.35: 93 %, 0.5: 92 %
+tune-c long hair: 2 people, 52 heads, seen at 0.1: 90 %, 0.2: 87 %, 0.35: 87 %, 0.5: 87 %
+tune-c: detected center off by -0.4, -4.9 px, width 1.00 of the assumed 0.26 m; false heads over 0.35: 7 in 170 frames
+  least seen: b0 48 %, b4 57 %, a5 74 %, b7 93 %, a4 93 %, a7 95 %

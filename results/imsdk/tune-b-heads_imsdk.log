@@ -1,0 +1,14 @@
+  wrong: {'scene': 'tune-b', 'pass': 'a7', 'follower_hair': 'short (men)', 'lane': 'lane2', 't': 10.17, 'true': 2, 'counted': 1, 'missed': 'a7'}
+  wrong: {'scene': 'tune-b', 'pass': 'a5', 'follower_hair': 'long01', 'lane': 'lane3', 't': 8.34, 'true': 2, 'counted': 1, 'missed': 'b5'}
+tune-b: 9 tickets, 18 people, counted 16, alarms 7, wrong way 0
+heads_imsdk: pairs right 7 of 9 (78 %)
+  follower braid01: 1 of 1
+  follower long01: 0 of 1
+  follower ponytail01: 2 of 2
+  follower short (men): 4 of 5
+tune-b leader: 216 heads, seen at 0.1: 99 %, 0.2: 98 %, 0.35: 97 %, 0.5: 96 %
+tune-b follower: 235 heads, seen at 0.1: 91 %, 0.2: 90 %, 0.35: 89 %, 0.5: 89 %
+tune-b short hair: 16 people, 396 heads, seen at 0.1: 98 %, 0.2: 98 %, 0.35: 97 %, 0.5: 97 %
+tune-b long hair: 2 people, 55 heads, seen at 0.1: 71 %, 0.2: 65 %, 0.35: 60 %, 0.5: 58 %
+tune-b: detected center off by -0.4, -4.0 px, width 1.01 of the assumed 0.26 m; false heads over 0.35: 5 in 169 frames
+  least seen: b5 26 %, a7 71 %, b7 87 %, a0 93 %, b4 96 %, b8 96 %

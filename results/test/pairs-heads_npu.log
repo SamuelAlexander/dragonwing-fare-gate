@@ -1,0 +1,14 @@
+pairs-b: 9 tickets, 18 people, counted 18, alarms 9, wrong way 0
+pairs-c: 9 tickets, 18 people, counted 18, alarms 9, wrong way 0
+  wrong: {'scene': 'pairs-d', 'pass': 'a2', 'follower_hair': 'long01', 'lane': 'lane3', 't': 5.5, 'true': 2, 'counted': 1, 'missed': 'b2'}
+pairs-d: 9 tickets, 18 people, counted 17, alarms 8, wrong way 0
+  wrong: {'scene': 'pairs-e', 'pass': 'a6', 'follower_hair': 'long01', 'lane': 'lane1', 't': 9.27, 'true': 2, 'counted': 1, 'missed': 'b6'}
+pairs-e: 9 tickets, 18 people, counted 17, alarms 8, wrong way 0
+pairs-f: 9 tickets, 18 people, counted 18, alarms 9, wrong way 0
+pairs-g: 9 tickets, 18 people, counted 18, alarms 9, wrong way 0
+heads_npu: pairs right 52 of 54 (96 %)
+  follower bob01: 6 of 6
+  follower braid01: 4 of 4
+  follower long01: 5 of 7
+  follower ponytail01: 7 of 7
+  follower short (men): 30 of 30

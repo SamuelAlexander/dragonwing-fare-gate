@@ -1,0 +1,62 @@
+== cam-20 heads_ml
+  wrong: {'scene': 'cam-20', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+  wrong: {'scene': 'cam-20', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'a4'}
+cam-20: 9 tickets, 18 people, counted 16, alarms 7, wrong way 0
+heads_ml: pairs right 7 of 9 (78 %)
+cam-20 short hair: 8 people, 220 heads, seen at 0.1: 100 %, 0.2: 100 %, 0.35: 100 %, 0.5: 100 %
+cam-20 long hair: 10 people, 266 heads, seen at 0.1: 80 %, 0.2: 77 %, 0.35: 73 %, 0.5: 70 %
+cam-20: detected center off by -0.1, -2.3 px, width 0.97 of the assumed 0.26 m; false heads over 0.35: 3 in 168 frames
+== cam-40 heads_ml
+  wrong: {'scene': 'cam-40', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+  wrong: {'scene': 'cam-40', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'b4'}
+  wrong: {'scene': 'cam-40', 'pass': 'a8', 'lane': 'lane3', 't': 11.36, 'true': 2, 'counted': 1, 'missed': 'a8'}
+cam-40: 9 tickets, 18 people, counted 15, alarms 6, wrong way 0
+heads_ml: pairs right 6 of 9 (67 %)
+cam-40 short hair: 8 people, 222 heads, seen at 0.1: 100 %, 0.2: 99 %, 0.35: 99 %, 0.5: 99 %
+cam-40 long hair: 10 people, 268 heads, seen at 0.1: 71 %, 0.2: 66 %, 0.35: 60 %, 0.5: 56 %
+cam-40: detected center off by -0.2, -0.2 px, width 1.02 of the assumed 0.26 m; false heads over 0.35: 9 in 168 frames
+== pairs-a heads_ml
+  wrong: {'scene': 'pairs-a', 'pass': 'a3', 'lane': 'lane1', 't': 6.69, 'true': 2, 'counted': 1, 'missed': 'b3'}
+  wrong: {'scene': 'pairs-a', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+  wrong: {'scene': 'pairs-a', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'b4'}
+  wrong: {'scene': 'pairs-a', 'pass': 'a7', 'lane': 'lane2', 't': 10.14, 'true': 2, 'counted': 1, 'missed': 'b7'}
+  wrong: {'scene': 'pairs-a', 'pass': 'a8', 'lane': 'lane3', 't': 11.36, 'true': 2, 'counted': 1, 'missed': 'a8'}
+pairs-a: 9 tickets, 18 people, counted 13, alarms 4, wrong way 0
+heads_ml: pairs right 4 of 9 (44 %)
+pairs-a short hair: 8 people, 222 heads, seen at 0.1: 99 %, 0.2: 98 %, 0.35: 98 %, 0.5: 97 %
+pairs-a long hair: 10 people, 268 heads, seen at 0.1: 50 %, 0.2: 42 %, 0.35: 36 %, 0.5: 30 %
+pairs-a: detected center off by 0.3, -0.0 px, width 1.08 of the assumed 0.26 m; false heads over 0.35: 26 in 168 frames
+== cam-40f heads_ml
+cam-40f: 9 tickets, 18 people, counted 18, alarms 9, wrong way 0
+heads_ml: pairs right 9 of 9 (100 %)
+cam-40f short hair: 8 people, 222 heads, seen at 0.1: 100 %, 0.2: 100 %, 0.35: 100 %, 0.5: 100 %
+cam-40f long hair: 10 people, 266 heads, seen at 0.1: 97 %, 0.2: 97 %, 0.35: 95 %, 0.5: 94 %
+cam-40f: detected center off by -0.9, -3.1 px, width 1.03 of the assumed 0.26 m; false heads over 0.35: 9 in 168 frames
+== cam-20 fuse1-50
+  wrong: {'scene': 'cam-20', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+cam-20: 9 tickets, 18 people, counted 17, alarms 8, wrong way 0
+fuse1-50: pairs right 8 of 9 (89 %)
+cam-20 short hair: 8 people, 220 heads, seen at 0.1: 100 %, 0.2: 100 %, 0.35: 100 %, 0.5: 100 %
+cam-20 long hair: 10 people, 266 heads, seen at 0.1: 82 %, 0.2: 80 %, 0.35: 79 %, 0.5: 76 %
+cam-20: detected center off by 0.0, -2.4 px, width 0.97 of the assumed 0.26 m; false heads over 0.35: 10 in 168 frames
+== cam-40 fuse1-50
+  wrong: {'scene': 'cam-40', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+  wrong: {'scene': 'cam-40', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'b4'}
+cam-40: 9 tickets, 18 people, counted 16, alarms 7, wrong way 0
+fuse1-50: pairs right 7 of 9 (78 %)
+cam-40 short hair: 8 people, 222 heads, seen at 0.1: 100 %, 0.2: 100 %, 0.35: 100 %, 0.5: 100 %
+cam-40 long hair: 10 people, 268 heads, seen at 0.1: 73 %, 0.2: 69 %, 0.35: 66 %, 0.5: 61 %
+cam-40: detected center off by -0.2, -0.1 px, width 1.02 of the assumed 0.26 m; false heads over 0.35: 32 in 168 frames
+== pairs-a fuse1-50
+  wrong: {'scene': 'pairs-a', 'pass': 'a3', 'lane': 'lane1', 't': 6.69, 'true': 2, 'counted': 1, 'missed': 'b3'}
+pairs-a: 9 tickets, 18 people, counted 17, alarms 8, wrong way 0
+fuse1-50: pairs right 8 of 9 (89 %)
+pairs-a short hair: 8 people, 222 heads, seen at 0.1: 99 %, 0.2: 98 %, 0.35: 98 %, 0.5: 97 %
+pairs-a long hair: 10 people, 268 heads, seen at 0.1: 52 %, 0.2: 46 %, 0.35: 43 %, 0.5: 36 %
+pairs-a: detected center off by 0.4, 0.0 px, width 1.07 of the assumed 0.26 m; false heads over 0.35: 76 in 168 frames
+== cam-40f fuse1-50
+cam-40f: 9 tickets, 18 people, counted 18, alarms 9, wrong way 0
+fuse1-50: pairs right 9 of 9 (100 %)
+cam-40f short hair: 8 people, 222 heads, seen at 0.1: 100 %, 0.2: 100 %, 0.35: 100 %, 0.5: 100 %
+cam-40f long hair: 10 people, 266 heads, seen at 0.1: 97 %, 0.2: 97 %, 0.35: 96 %, 0.5: 94 %
+cam-40f: detected center off by -0.9, -3.1 px, width 1.03 of the assumed 0.26 m; false heads over 0.35: 26 in 168 frames

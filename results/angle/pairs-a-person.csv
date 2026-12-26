@@ -1,0 +1,10 @@
+scene,pass,lane,t,true,counted,missed,extra
+pairs-a,a0,lane1,3.88,2,2,,0
+pairs-a,a3,lane1,6.69,2,4,,2
+pairs-a,a6,lane1,9.69,2,2,,0
+pairs-a,a1,lane2,4.25,2,2,,0
+pairs-a,a4,lane2,7.72,2,1,b4,0
+pairs-a,a7,lane2,10.14,2,4,,2
+pairs-a,a2,lane3,5.47,2,2,,0
+pairs-a,a5,lane3,8.52,2,2,,0
+pairs-a,a8,lane3,11.36,2,2,,0

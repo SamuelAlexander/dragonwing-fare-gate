@@ -1,0 +1,28 @@
+== all heads visible
+pairs-a: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2
+pairs-b: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2
+pairs-c: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2
+pairs-d: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2
+pairs-e: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2
+pairs-f: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 2:4
+cam-20: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 2:4 1:2
+cam-90: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2
+normal-a: true 10 tickets, 10 people, 0 without a ticket | counted 10 people, 0 without a ticket, wrong way 0, passes 1:1 1:1 1:1 1:1 4:4 1:1 1:1
+normal-b: true 10 tickets, 10 people, 0 without a ticket | counted 10 people, 0 without a ticket, wrong way 0, passes 1:1 1:1 1:1 1:1 4:4 1:1 1:1
+normal-c: true 10 tickets, 10 people, 0 without a ticket | counted 10 people, 0 without a ticket, wrong way 0, passes 1:1 1:1 1:1 1:1 4:4 1:1 1:1
+normal-d: true 10 tickets, 10 people, 0 without a ticket | counted 10 people, 0 without a ticket, wrong way 0, passes 1:1 1:1 1:1 1:1 4:4 1:1 1:1
+normal-e: true 10 tickets, 10 people, 0 without a ticket | counted 10 people, 0 without a ticket, wrong way 0, passes 1:1 1:1 1:1 1:1 4:4 1:1 1:1
+== --hide
+pairs-a: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2
+pairs-b: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2
+pairs-c: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2
+pairs-d: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2
+pairs-e: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2
+pairs-f: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 2:4
+cam-20: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 2:4 1:2
+cam-90: true 9 tickets, 18 people, 9 without a ticket | counted 18 people, 9 without a ticket, wrong way 0, passes 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2 1:2
+normal-a: true 10 tickets, 10 people, 0 without a ticket | counted 10 people, 0 without a ticket, wrong way 0, passes 1:1 1:1 1:1 1:1 4:4 1:1 1:1
+normal-b: true 10 tickets, 10 people, 0 without a ticket | counted 10 people, 0 without a ticket, wrong way 0, passes 1:1 1:1 1:1 1:1 4:4 1:1 1:1
+normal-c: true 10 tickets, 10 people, 0 without a ticket | counted 10 people, 0 without a ticket, wrong way 0, passes 1:1 1:1 1:1 1:1 4:4 1:1 1:1
+normal-d: true 10 tickets, 10 people, 0 without a ticket | counted 10 people, 0 without a ticket, wrong way 0, passes 1:1 1:1 1:1 1:1 4:4 1:1 1:1
+normal-e: true 10 tickets, 10 people, 0 without a ticket | counted 10 people, 0 without a ticket, wrong way 0, passes 1:1 1:1 1:1 1:1 4:4 1:1 1:1

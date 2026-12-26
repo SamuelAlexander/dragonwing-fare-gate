@@ -1,0 +1,10 @@
+scene,pass,follower_hair,lane,t,true,counted,missed,extra
+gap-40,a0,short (men),lane1,3.38,2,2,,0
+gap-40,a3,long01,lane1,6.12,2,2,,0
+gap-40,a6,ponytail01,lane1,9.13,2,2,,0
+gap-40,a1,bob01,lane2,4.24,2,2,,0
+gap-40,a4,short (men),lane2,7.87,2,2,,0
+gap-40,a7,bob01,lane2,10.14,2,1,a7,0
+gap-40,a2,braid01,lane3,5.45,2,2,,0
+gap-40,a5,braid01,lane3,8.14,2,2,,0
+gap-40,a8,short (men),lane3,10.88,2,2,,0

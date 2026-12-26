@@ -1,0 +1,26 @@
+# internal working files (never public)
+AGENTS.md
+CLAUDE.md
+PLAN.md
+NOTES.md
+HANDOFF.md
+SHOTLIST.md
+.claude/
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+# big or licensed data stays in ~/Datasets
+data/
+datasets/
+# launch kit, launch log and video masters (videos ship as release assets; launch skill)
+media/
+# model files are fetched or compiled, see scripts/
+models/*.tflite
+!models/heads_w8a8_6out.tflite
+models/*.onnx
+# app output on the board
+runs/
+images/src/assets/board-photo.jpg

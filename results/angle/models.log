@@ -1,0 +1,18 @@
+cam-20 | heads_npu: pairs right 8 of 9 (89 %) | of 18 counted 17, alarms 8, wrong way 0 | head seen: short hair 100, long hair 73 | false heads over 0.35: 3 in 168 frames
+pairs-a | heads_npu: pairs right 5 of 9 (56 %) | of 18 counted 14, alarms 5, wrong way 0 | head seen: short hair 97, long hair 41 | false heads over 0.35: 23 in 168 frames
+cam-90 | heads_npu: pairs right 5 of 9 (56 %) | of 18 counted 21, alarms 9, wrong way 0 | head seen: short hair 84, long hair 35 | false heads over 0.35: 179 in 168 frames
+cam-20 | heads: pairs right 7 of 9 (78 %) | of 18 counted 16, alarms 7, wrong way 0 | head seen: short hair 100, long hair 73 | false heads over 0.35: 3 in 168 frames
+pairs-a | heads: pairs right 4 of 9 (44 %) | of 18 counted 13, alarms 4, wrong way 0 | head seen: short hair 98, long hair 36 | false heads over 0.35: 24 in 168 frames
+cam-90 | heads: pairs right 7 of 9 (78 %) | of 18 counted 17, alarms 8, wrong way 0 | head seen: short hair 81, long hair 31 | false heads over 0.35: 185 in 168 frames
+cam-20 | person_npu: pairs right 0 of 9 (0 %) | of 18 counted 27, alarms 14, wrong way 2 | head seen: short hair -, long hair - | 
+pairs-a | person_npu: pairs right 6 of 9 (67 %) | of 18 counted 21, alarms 10, wrong way 0 | head seen: short hair -, long hair - | 
+cam-90 | person_npu: pairs right 1 of 9 (11 %) | of 18 counted 19, alarms 9, wrong way 0 | head seen: short hair -, long hair - | 
+cam-20 | pose: pairs right 5 of 9 (56 %) | of 18 counted 21, alarms 10, wrong way 1 | head seen: short hair 95, long hair 77 | false heads over 0.35: 51 in 168 frames
+pairs-a | pose: pairs right 6 of 9 (67 %) | of 18 counted 21, alarms 10, wrong way 0 | head seen: short hair 85, long hair 50 | false heads over 0.35: 152 in 168 frames
+cam-90 | pose: pairs right 0 of 9 (0 %) | of 18 counted 8, alarms 0, wrong way 0 | head seen: short hair 17, long hair 5 | false heads over 0.35: 43 in 168 frames
+cam-20 | wb-s: pairs right 0 of 9 (0 %) | of 18 counted 6, alarms 0, wrong way 2 | head seen: short hair 15, long hair 1 | false heads over 0.35: 1094 in 168 frames
+pairs-a | wb-s: pairs right 0 of 9 (0 %) | of 18 counted 4, alarms 0, wrong way 2 | head seen: short hair 7, long hair 1 | false heads over 0.35: 704 in 168 frames
+cam-90 | wb-s: pairs right 0 of 9 (0 %) | of 18 counted 8, alarms 0, wrong way 0 | head seen: short hair 9, long hair 2 | false heads over 0.35: 721 in 168 frames
+cam-20 | wb-c: pairs right 0 of 9 (0 %) | of 18 counted 5, alarms 0, wrong way 0 | head seen: short hair 0, long hair 3 | false heads over 0.35: 587 in 168 frames
+pairs-a | wb-c: pairs right 3 of 9 (33 %) | of 18 counted 9, alarms 3, wrong way 0 | head seen: short hair 3, long hair 11 | false heads over 0.35: 1023 in 168 frames
+cam-90 | wb-c: pairs right 2 of 9 (22 %) | of 18 counted 14, alarms 4, wrong way 0 | head seen: short hair 6, long hair 7 | false heads over 0.35: 1703 in 168 frames

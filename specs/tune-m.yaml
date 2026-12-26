@@ -1,0 +1,35 @@
+name: tune-m
+title: Fare gate, normal traffic, everyone has a ticket (synthetic)
+duration_s: 11.6
+fps: 12
+size: [960, 960]
+seed: 212
+camera: {pos: [4.0, 4.1, 3.2], look_at: [4.0, 6.0, 1.6], lens_mm: 20}
+room:
+  size: [8.0, 16.0]
+  height: 5.0
+  doors: [{wall: n, at: 4.0, width: 5.0}]
+  props:
+    - {type: gate, at: [2.75, 6.0], width: 0.9, length: 1.0}
+    - {type: gate, at: [4.0, 6.0], width: 0.9, length: 1.0}
+    - {type: gate, at: [5.25, 6.0], width: 0.9, length: 1.0}
+lines:
+  - {name: lane1, label: Lane 1, a: [2.3, 6.0], b: [3.2, 6.0], in_dir: up, tailgate_s: 1.5}
+  - {name: lane2, label: Lane 2, a: [3.55, 6.0], b: [4.45, 6.0], in_dir: up, tailgate_s: 1.5}
+  - {name: lane3, label: Lane 3, a: [4.8, 6.0], b: [5.7, 6.0], in_dir: up, tailgate_s: 1.5}
+analytics: {name: tune-m, title: Fare gate (synthetic), camera: CAM 01, confidence: 30}
+people:
+  - {id: a0, start: {t: 0.24, at: [5.25, 2.6]}, steps: [{walk: [5.25, 14.0], speed: 0.97}], body: {sex: male, stature_cm: 168}}
+  - {id: a1, start: {t: 3.16, at: [5.25, 2.6]}, steps: [{walk: [5.25, 14.0], speed: 1.3}], body: {sex: female, hair: long01, stature_cm: 169}}
+  - {id: a2, start: {t: 6.03, at: [5.25, 2.6]}, steps: [{walk: [5.25, 14.0], speed: 1.0}], body: {sex: male, stature_cm: 160}}
+  - {id: s0, start: {t: 0.86, at: [2.63, 2.6]}, steps: [{walk: [2.63, 14.0], speed: 0.97}], body: {sex: male, stature_cm: 171}}
+  - {id: s1, start: {t: 3.77, at: [2.63, 2.6]}, steps: [{walk: [2.63, 14.0], speed: 1.13}], body: {sex: female, hair: ponytail01, stature_cm: 177}}
+  - {id: s2, start: {t: 6.74, at: [2.63, 2.6]}, steps: [{walk: [2.63, 14.0], speed: 1.28}], body: {sex: male, stature_cm: 168}}
+  - {id: q0, start: {t: 1.0, at: [4.0, 2.6]}, steps: [{walk: [4.0, 14.0], speed: 0.95}], body: {sex: male, stature_cm: 170}}
+  - {id: q1, follow: {who: q0, gap_m: 0.8}, body: {sex: male, stature_cm: 165}}
+  - {id: q2, follow: {who: q0, gap_m: 1.6}, body: {sex: female, hair: bob01, stature_cm: 176}}
+  - {id: q3, follow: {who: q0, gap_m: 2.4}, body: {sex: male, stature_cm: 162}}
+objects:
+  - {id: bag0, type: suitcase, carried_by: s0, hand: right, hold_m: 0.3, drop_t: 11.3, set_down_s: 0.15, rgb: [0.40, 0.07, 0.14]}
+  - {id: bag1, type: suitcase, carried_by: s1, hand: right, hold_m: 0.3, drop_t: 11.3, set_down_s: 0.15, rgb: [0.49, 0.17, 0.07]}
+  - {id: bag2, type: suitcase, carried_by: s2, hand: right, hold_m: 0.3, drop_t: 11.3, set_down_s: 0.15, rgb: [0.75, 0.44, 0.32]}

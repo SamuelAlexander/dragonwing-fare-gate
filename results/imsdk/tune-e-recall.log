@@ -1,0 +1,6 @@
+tune-e leader: 239 heads, seen at 0.1: 99 %, 0.2: 99 %, 0.35: 97 %, 0.5: 96 %
+tune-e follower: 239 heads, seen at 0.1: 99 %, 0.2: 98 %, 0.35: 96 %, 0.5: 94 %
+tune-e short hair: 15 people, 397 heads, seen at 0.1: 99 %, 0.2: 99 %, 0.35: 98 %, 0.5: 97 %
+tune-e long hair: 3 people, 81 heads, seen at 0.1: 98 %, 0.2: 95 %, 0.35: 90 %, 0.5: 86 %
+tune-e: detected center off by -0.2, -4.0 px, width 1.07 of the assumed 0.26 m; false heads over 0.35: 6 in 168 frames
+  least seen: a8 84 %, b4 85 %, b7 90 %, a4 93 %, b0 93 %, b1 96 %

@@ -1,0 +1,39 @@
+name: cam-40f
+title: Fare gate, two people on one opening (synthetic)
+duration_s: 14.0
+fps: 12
+size: [960, 960]
+seed: 101
+camera: {pos: [4.0, 7.9, 3.2], look_at: [4.0, 6.0, 1.6], lens_mm: 20}
+room:
+  size: [8.0, 16.0]
+  height: 5.0
+  doors: [{wall: n, at: 4.0, width: 5.0}]
+  props:
+    - {type: gate, at: [2.75, 6.0], width: 0.9, length: 1.0}
+    - {type: gate, at: [4.0, 6.0], width: 0.9, length: 1.0}
+    - {type: gate, at: [5.25, 6.0], width: 0.9, length: 1.0}
+lines:
+  - {name: lane1, label: Lane 1, a: [2.3, 6.0], b: [3.2, 6.0], in_dir: down, tailgate_s: 1.5}
+  - {name: lane2, label: Lane 2, a: [3.55, 6.0], b: [4.45, 6.0], in_dir: down, tailgate_s: 1.5}
+  - {name: lane3, label: Lane 3, a: [4.8, 6.0], b: [5.7, 6.0], in_dir: down, tailgate_s: 1.5}
+analytics: {name: cam-40f, title: Fare gate (synthetic), camera: CAM 01, confidence: 30}
+people:
+  - {id: a0, start: {t: 0.22, at: [2.75, 2.6]}, steps: [{walk: [2.75, 14.0], speed: 1.02}], body: {sex: female, stature_cm: 155}}
+  - {id: b0, follow: {who: a0, gap_m: 0.5}, body: {sex: male, stature_cm: 169}}
+  - {id: a1, start: {t: 1.12, at: [4.0, 2.6]}, steps: [{walk: [4.0, 14.0], speed: 1.27}], body: {sex: female, stature_cm: 165}}
+  - {id: b1, follow: {who: a1, gap_m: 0.5}, body: {sex: female, stature_cm: 162}}
+  - {id: a2, start: {t: 1.81, at: [5.25, 2.6]}, steps: [{walk: [5.25, 14.0], speed: 1.02}], body: {sex: male, stature_cm: 158}}
+  - {id: b2, follow: {who: a2, gap_m: 0.5}, body: {sex: male, stature_cm: 170}}
+  - {id: a3, start: {t: 3.09, at: [2.75, 2.6]}, steps: [{walk: [2.75, 14.0], speed: 1.06}], body: {sex: female, stature_cm: 164}}
+  - {id: b3, follow: {who: a3, gap_m: 0.5}, body: {sex: female, stature_cm: 168}}
+  - {id: a4, start: {t: 3.96, at: [4.0, 2.6]}, steps: [{walk: [4.0, 14.0], speed: 0.99}], body: {sex: female, stature_cm: 159}}
+  - {id: b4, follow: {who: a4, gap_m: 0.5}, body: {sex: female, stature_cm: 153}}
+  - {id: a5, start: {t: 4.86, at: [5.25, 2.6]}, steps: [{walk: [5.25, 14.0], speed: 1.03}], body: {sex: male, stature_cm: 157}}
+  - {id: b5, follow: {who: a5, gap_m: 0.5}, body: {sex: male, stature_cm: 174}}
+  - {id: a6, start: {t: 6.07, at: [2.75, 2.6]}, steps: [{walk: [2.75, 14.0], speed: 1.03}], body: {sex: male, stature_cm: 166}}
+  - {id: b6, follow: {who: a6, gap_m: 0.5}, body: {sex: female, stature_cm: 168}}
+  - {id: a7, start: {t: 6.8, at: [4.0, 2.6]}, steps: [{walk: [4.0, 14.0], speed: 1.15}], body: {sex: male, stature_cm: 175}}
+  - {id: b7, follow: {who: a7, gap_m: 0.5}, body: {sex: female, stature_cm: 166}}
+  - {id: a8, start: {t: 7.61, at: [5.25, 2.6]}, steps: [{walk: [5.25, 14.0], speed: 1.0}], body: {sex: female, stature_cm: 175}}
+  - {id: b8, follow: {who: a8, gap_m: 0.5}, body: {sex: male, stature_cm: 161}}

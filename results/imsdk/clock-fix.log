@@ -1,0 +1,5 @@
+tune-b: 169 frames, 9 alerts, first event {"event": "mismatch", "lane": "lane1", "t": 4.833, "start": 2.917, "ti
+tune-c: 170 frames, 9 alerts, first event {"event": "mismatch", "lane": "lane1", "t": 4.25, "start": 2.488, "tic
+tune-d: 169 frames, 9 alerts, first event {"event": "mismatch", "lane": "lane1", "t": 4.083, "start": 2.27, "tic
+tune-e: 168 frames, 9 alerts, first event {"event": "mismatch", "lane": "lane1", "t": 4.833, "start": 2.905, "ti
+tune-n: 139 frames, 0 alerts, first event {"event": "pass", "lane": "lane1", "t": 5.585, "start": 3.062, "ticket

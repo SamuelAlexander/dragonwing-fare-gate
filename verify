@@ -1,0 +1,17 @@
+#!/bin/bash
+# ./verify: the project's own pass/fail check, on this computer, no board needed. The board's runs are in results/imsdk/readme-steps.log and results/test/.
+set -u; cd "$(dirname "$0")"; T=$(mktemp -d); trap 'rm -rf "$T"' EXIT; bad=0
+say() { echo "FAIL: $1"; bad=1; }
+replay() { python3 -m app.replay --lanes "samples/$1/lanes.json" --heads "samples/$1/heads.jsonl" --taps "samples/$1/taps.jsonl" --fps 12 --text > "$T/$1" 2>&1 || say "replay of $1"; }
+uv run --quiet --with pytest --with numpy --with opencv-python-headless pytest -q tests > "$T/tests" 2>&1 & A=$!
+for s in two-on-one-ticket suitcases staff-zone; do replay "$s"; done
+own() { if command -v "$1" > /dev/null; then "$@"; else echo "skipped: $1 is a tool of the author's own"; fi; }
+own check-claims . > "$T/claims" 2>&1 & B=$!
+own check-prose README.md > "$T/prose" 2>&1 & C=$!
+own check-visuals README.md > "$T/visuals" 2>&1 & D=$!
+own check-brand --strict images media > "$T/brand" 2>&1 & E=$!
+for j in "$A:tests" "$B:claims" "$C:prose" "$D:visuals" "$E:brand"; do wait "${j%%:*}" || say "${j##*:}"; tail -2 "$T/${j##*:}"; done; wait
+[ "$(grep -c mismatch "$T/two-on-one-ticket")" = 8 ] || say "the pairs sample must raise 8 alerts (9 pairs, one known miss)"
+[ -s "$T/suitcases" ] && ! grep -q mismatch "$T/suitcases" || say "normal traffic must raise no alert"
+[ "$(grep -c mismatch "$T/staff-zone")" = 9 ] || say "the staff-area sample must raise 9 alerts, one a pair"
+[ $bad = 0 ] && echo "verify: pass"; exit $bad

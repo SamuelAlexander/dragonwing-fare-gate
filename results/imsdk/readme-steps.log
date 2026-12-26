@@ -1,0 +1,85 @@
+== start_container
+webcam node: /dev/video0 (MX Brio)
+webcam node: /dev/video1 (MX Brio)
+9435c96588a2732cb00b4b31a9309df999a0e46482372af22bafa223f8279cab
+started qimsdk-gate; enter with: docker exec -it qimsdk-gate bash
+exit 0
+== two-on-one-ticket
+   4.25 s  mismatch: 1 ticket, 2 people (lane1)
+   5.31 s  pass: 1 ticket, 2 people (lane1)
+   6.00 s  mismatch: 1 ticket, 2 people (lane2)
+   6.59 s  pass: 1 ticket, 2 people (lane2)
+   7.00 s  pass: 1 ticket, 1 person (lane3)
+   7.17 s  mismatch: 1 ticket, 2 people (lane1)
+   8.05 s  pass: 1 ticket, 2 people (lane1)
+   8.42 s  mismatch: 1 ticket, 2 people (lane2)
+   8.67 s  mismatch: 1 ticket, 2 people (lane3)
+   9.33 s  pass: 1 ticket, 2 people (lane2)
+   9.75 s  pass: 1 ticket, 2 people (lane3)
+  10.00 s  mismatch: 1 ticket, 2 people (lane1)
+  11.08 s  pass: 1 ticket, 2 people (lane1)
+  11.17 s  mismatch: 1 ticket, 2 people (lane2)
+  12.25 s  pass: 1 ticket, 2 people (lane2)
+  12.42 s  mismatch: 1 ticket, 2 people (lane3)
+  13.50 s  pass: 1 ticket, 2 people (lane3)
+samples/two-on-one-ticket/clip.mp4: 170 frames in 1.88 s, first-frame setup included; Python 2.3 ms a frame; errors 0
+exit 0
+== suitcases
+   5.17 s  pass: 1 ticket, 1 person (lane3)
+   5.58 s  pass: 1 ticket, 1 person (lane2)
+   8.00 s  pass: 1 ticket, 1 person (lane3)
+   8.58 s  pass: 1 ticket, 1 person (lane2)
+   9.00 s  pass: 4 tickets, 4 people (lane1)
+  10.83 s  pass: 1 ticket, 1 person (lane3)
+  11.53 s  pass: 1 ticket, 1 person (lane2)
+samples/suitcases/clip.mp4: 137 frames in 1.77 s, first-frame setup included; Python 2.1 ms a frame; errors 0
+exit 0
+== staff-zone --live
+   4.08 s  mismatch: 1 ticket, 2 people (lane1)
+   5.17 s  pass: 1 ticket, 2 people (lane1)
+   5.83 s  mismatch: 1 ticket, 2 people (lane2)
+   6.50 s  mismatch: 1 ticket, 2 people (lane3)
+   6.50 s  pass: 1 ticket, 2 people (lane2)
+   6.83 s  zone_enter: 2 people in Staff only
+   7.58 s  pass: 1 ticket, 2 people (lane3)
+   7.83 s  mismatch: 1 ticket, 2 people (lane1)
+   8.08 s  mismatch: 1 ticket, 2 people (lane2)
+   8.50 s  pass: 1 ticket, 2 people (lane1)
+   9.25 s  pass: 1 ticket, 2 people (lane2)
+   9.58 s  mismatch: 1 ticket, 2 people (lane3)
+  10.00 s  mismatch: 1 ticket, 2 people (lane1)
+  10.17 s  pass: 1 ticket, 2 people (lane3)
+  11.00 s  mismatch: 1 ticket, 2 people (lane2)
+  11.08 s  pass: 1 ticket, 2 people (lane1)
+  11.67 s  mismatch: 1 ticket, 2 people (lane3)
+  12.08 s  pass: 1 ticket, 2 people (lane2)
+  12.75 s  pass: 1 ticket, 2 people (lane3)
+  14.00 s  zone_clear: Staff only clear
+samples/staff-zone/clip.mp4: 169 frames in 15.11 s, first-frame setup included; Python 3.0 ms a frame; errors 0
+exit 0
+== subscriber
+faregate/counts [{"hour": 0, "lane": "lane1", "tickets": 3, "people": 6, "extra": 3, "wrong_way": 0, "passes": 3}, {"hour": 0, "lane": "lane2", "tickets": 3, "people": 6,
+faregate/tap {"lane": "lane1"}
+faregate/tap {"lane": "lane2"}
+faregate/event {"event": "mismatch", "lane": "lane1", "t": 4.083, "start": 2.417, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+faregate/tap {"lane": "lane3"}
+faregate/event {"event": "pass", "lane": "lane1", "t": 5.167, "start": 2.417, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+faregate/event {"event": "mismatch", "lane": "lane2", "t": 5.833, "start": 4.083, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+faregate/tap {"lane": "lane1"}
+tap 9
+event 20
+counts 2
+== bad name
+no sample nope; there are: staff-zone
+suitcases
+two-on-one-ticket
+exit 1
+total 156
+drwxrwxr-x  2 ubuntu ubuntu   4096 Dec 24 15:10 .
+drwx------ 39 ubuntu ubuntu   4096 Dec 24 15:10 ..
+-rw-rw-r--  1 ubuntu ubuntu   2079 Dec 24 15:11 app.log
+-rw-r--r--  1 root   root      350 Dec 24 15:11 counts.json
+-rw-rw-r--  1 ubuntu ubuntu    441 Dec 24 15:11 errors.log
+-rw-r--r--  1 root   root     2872 Dec 24 15:11 events.jsonl
+-rw-r--r--  1 root   root   132172 Dec 24 15:11 heads.jsonl
+qimsdk-gate

@@ -1,0 +1,8 @@
+  wrong: {'scene': 'gap-40', 'pass': 'a7', 'follower_hair': 'bob01', 'lane': 'lane2', 't': 10.14, 'true': 2, 'counted': 1, 'missed': 'a7'}
+gap-40: 9 tickets, 18 people, counted 17, alarms 8, wrong way 0
+heads_npu: pairs right 8 of 9 (89 %)
+  follower bob01: 1 of 2
+  follower braid01: 2 of 2
+  follower long01: 1 of 1
+  follower ponytail01: 1 of 1
+  follower short (men): 3 of 3

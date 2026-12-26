@@ -1,0 +1,32 @@
+# tune-d (tuning scene), IQ-9075, 24 Dec 2026: scripts/mqtt_taps.sh tune-d. Simulated taps, live over MQTT; zone from scripts/zone_file.py tune-d lane3 6.8 8.5
+clips/tune-d-orig.mp4: 169 frames in 15.13 s, first-frame setup included; Python 2.9 ms a frame; errors 0
+2026-12-24T10:28:27+0000 faregate/tap {"lane": "lane1"}
+2026-12-24T10:28:29+0000 faregate/tap {"lane": "lane2"}
+2026-12-24T10:28:29+0000 faregate/event {"event": "mismatch", "lane": "lane1", "t": 4.25, "start": 2.583, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:29+0000 faregate/tap {"lane": "lane3"}
+2026-12-24T10:28:30+0000 faregate/event {"event": "pass", "lane": "lane1", "t": 5.417, "start": 2.583, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:31+0000 faregate/event {"event": "mismatch", "lane": "lane2", "t": 6.0, "start": 4.25, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:31+0000 faregate/tap {"lane": "lane1"}
+2026-12-24T10:28:31+0000 faregate/tap {"lane": "lane2"}
+2026-12-24T10:28:31+0000 faregate/event {"event": "mismatch", "lane": "lane3", "t": 6.667, "start": 4.917, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:31+0000 faregate/event {"event": "pass", "lane": "lane2", "t": 6.667, "start": 4.25, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:32+0000 faregate/event {"event": "zone_enter", "zone": "Staff only", "t": 7.0, "people": 2, "text": "2 people in Staff only"}
+2026-12-24T10:28:32+0000 faregate/event {"event": "pass", "lane": "lane3", "t": 7.75, "start": 4.917, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:32+0000 faregate/tap {"lane": "lane3"}
+2026-12-24T10:28:33+0000 faregate/event {"event": "mismatch", "lane": "lane1", "t": 8.0, "start": 6.333, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:33+0000 faregate/event {"event": "mismatch", "lane": "lane2", "t": 8.25, "start": 6.667, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:33+0000 faregate/tap {"lane": "lane1"}
+2026-12-24T10:28:33+0000 faregate/event {"event": "pass", "lane": "lane1", "t": 8.667, "start": 6.333, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:34+0000 faregate/event {"event": "pass", "lane": "lane2", "t": 9.333, "start": 6.667, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:34+0000 faregate/tap {"lane": "lane2"}
+2026-12-24T10:28:34+0000 faregate/event {"event": "mismatch", "lane": "lane3", "t": 9.75, "start": 7.833, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:35+0000 faregate/event {"event": "mismatch", "lane": "lane1", "t": 10.167, "start": 8.667, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:35+0000 faregate/tap {"lane": "lane3"}
+2026-12-24T10:28:35+0000 faregate/event {"event": "pass", "lane": "lane3", "t": 10.333, "start": 7.833, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:36+0000 faregate/event {"event": "mismatch", "lane": "lane2", "t": 11.167, "start": 9.5, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:36+0000 faregate/event {"event": "pass", "lane": "lane1", "t": 11.25, "start": 8.667, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:36+0000 faregate/event {"event": "mismatch", "lane": "lane3", "t": 11.833, "start": 10.333, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:37+0000 faregate/event {"event": "pass", "lane": "lane2", "t": 12.25, "start": 9.5, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:38+0000 faregate/event {"event": "pass", "lane": "lane3", "t": 12.917, "start": 10.333, "tickets": 1, "people": 2, "children": 0, "extra": 1, "text": "1 ticket, 2 people"}
+2026-12-24T10:28:39+0000 faregate/event {"event": "zone_clear", "zone": "Staff only", "t": 14.167, "people": 2, "text": "Staff only clear"}
+2026-12-24T10:28:39+0000 faregate/counts [{"hour": 0, "lane": "lane1", "tickets": 3, "people": 6, "extra": 3, "wrong_way": 0, "passes": 3}, {"hour": 0, "lane": "lane2", "tickets": 3, "people": 6, "extra": 3, "wrong_way": 0, "passes": 3}, {"hour": 0, "lane": "lane3", "tickets": 3, "people": 6, "extra": 3, "wrong_way": 0, "passes": 3}]

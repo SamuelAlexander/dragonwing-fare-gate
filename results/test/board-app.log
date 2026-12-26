@@ -1,0 +1,34 @@
+clips/pairs-b-orig.mp4: 170 frames in 1.88 s, first-frame setup included; Python 2.3 ms a frame; errors 0
+pairs-b: all 170 frames
+clips/pairs-c-orig.mp4: 169 frames in 1.89 s, first-frame setup included; Python 2.2 ms a frame; errors 0
+pairs-c: all 169 frames
+clips/pairs-d-orig.mp4: 170 frames in 1.82 s, first-frame setup included; Python 2.1 ms a frame; errors 0
+pairs-d: all 170 frames
+clips/pairs-e-orig.mp4: 169 frames in 1.82 s, first-frame setup included; Python 2.3 ms a frame; errors 0
+pairs-e: all 169 frames
+clips/pairs-f-orig.mp4: 169 frames in 2.13 s, first-frame setup included; Python 2.4 ms a frame; errors 0
+pairs-f: all 169 frames
+clips/pairs-g-orig.mp4: 170 frames in 2.17 s, first-frame setup included; Python 2.7 ms a frame; errors 0
+pairs-g: all 170 frames
+clips/long-b-orig.mp4: 170 frames in 2.14 s, first-frame setup included; Python 2.6 ms a frame; errors 0
+long-b: all 170 frames
+clips/long-c-orig.mp4: 169 frames in 2.14 s, first-frame setup included; Python 2.5 ms a frame; errors 0
+long-c: all 169 frames
+clips/long-d-orig.mp4: 170 frames in 2.09 s, first-frame setup included; Python 2.6 ms a frame; errors 0
+long-d: all 170 frames
+clips/long-e-orig.mp4: 169 frames in 1.85 s, first-frame setup included; Python 2.2 ms a frame; errors 0
+long-e: all 169 frames
+clips/long-f-orig.mp4: 169 frames in 1.82 s, first-frame setup included; Python 2.2 ms a frame; errors 0
+long-f: all 169 frames
+clips/long-g-orig.mp4: 170 frames in 1.87 s, first-frame setup included; Python 2.4 ms a frame; errors 0
+long-g: all 170 frames
+clips/normal-a-orig.mp4: 137 frames in 1.76 s, first-frame setup included; Python 2.3 ms a frame; errors 0
+normal-a: all 137 frames
+clips/normal-b-orig.mp4: 145 frames in 1.74 s, first-frame setup included; Python 2.2 ms a frame; errors 0
+normal-b: all 145 frames
+clips/normal-c-orig.mp4: 136 frames in 1.72 s, first-frame setup included; Python 2.0 ms a frame; errors 0
+normal-c: all 136 frames
+clips/normal-d-orig.mp4: 142 frames in 1.79 s, first-frame setup included; Python 2.2 ms a frame; errors 0
+normal-d: all 142 frames
+clips/normal-e-orig.mp4: 134 frames in 1.74 s, first-frame setup included; Python 2.0 ms a frame; errors 0
+normal-e: all 134 frames

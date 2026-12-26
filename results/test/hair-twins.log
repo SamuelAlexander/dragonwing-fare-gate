@@ -1,0 +1,24 @@
+24 women walk in both sets. Differences besides hair, follower: none; leader: [['hair'], ['hair'], ['hair'], ['hair'], ['hair'], ['hair'], ['hair'], ['hair']]
+17 have a bob, ponytail or braid in pairs and long loose hair in long. Seen, of 12 frames before the line; caught:
+  b b5 dark  top  bob01       9 1   long  0 0
+  e b7 light top  ponytail01 12 1   long  0 0
+  e b1 dark  top  ponytail01 12 1   long  1 0
+  g b8 dark  top  braid01    11 1   long  1 1
+  f b2 dark  top  braid01    12 1   long  2 1
+  e b5 light top  bob01      12 1   long  3 1
+  e b8 dark  top  braid01     9 1   long  3 1
+  f b8 dark  top  ponytail01 12 1   long  4 1
+  f b6 dark  top  bob01      12 1   long  5 1
+  g b3 dark  top  bob01      10 1   long  5 1
+  e b2 dark  top  braid01    12 1   long  6 1
+  c b3 dark  top  bob01      12 1   long  7 1
+  f b1 dark  top  ponytail01 12 1   long  8 1
+  g b1 dark  top  ponytail01 12 1   long  8 1
+  d b6 dark  top  bob01      12 1   long  9 1
+  c b6 light top  ponytail01 12 1   long 10 1
+  d b3 dark  top  ponytail01 12 1   long 10 1
+  caught 17 against 14; median seen 12 against 5; seen less with long hair 17
+dark top, long hair (long set): 17 women, missed 3, median seen 5, back in the picture 5 to 16; the same tops, other hair: 14, missed 0, median seen 12.0, back 15 to 36
+light top, long hair (long set): 7 women, missed 1, median seen 6, back in the picture 6 to 25; the same tops, other hair: 3, missed 0, median seen 12, back 76 to 97
+hair brightness, all 108 followers: 24 to 45 of 255; women 27 to 45
+both sets long, seen and caught: [('bb7', '5', '1', '6', '1'), ('db2', '0', '0', '0', '0'), ('eb0', '6', '1', '6', '1'), ('eb3', '7', '1', '6', '1'), ('eb6', '1', '0', '5', '1'), ('fb0', '8', '1', '9', '1'), ('fb5', '4', '1', '4', '1')]

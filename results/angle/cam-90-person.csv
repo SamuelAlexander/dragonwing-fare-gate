@@ -1,0 +1,10 @@
+scene,pass,lane,t,true,counted,missed,extra
+cam-90,a0,lane1,3.88,2,3,,1
+cam-90,a3,lane1,6.69,2,3,,1
+cam-90,a6,lane1,9.69,2,3,,1
+cam-90,a1,lane2,4.25,2,1,a1,0
+cam-90,a4,lane2,7.72,2,0,a4+b4,0
+cam-90,a7,lane2,10.14,2,1,a7,0
+cam-90,a2,lane3,5.47,2,2,,0
+cam-90,a5,lane3,8.52,2,3,,1
+cam-90,a8,lane3,11.36,2,3,,1

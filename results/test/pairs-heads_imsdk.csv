@@ -1,0 +1,55 @@
+scene,pass,follower_hair,lane,t,true,counted,missed,extra
+pairs-b,a0,short (men),lane1,3.44,2,2,,0
+pairs-b,a3,short (men),lane1,6.46,2,2,,0
+pairs-b,a6,short (men),lane1,9.78,2,2,,0
+pairs-b,a1,short (men),lane2,4.35,2,2,,0
+pairs-b,a4,short (men),lane2,7.45,2,2,,0
+pairs-b,a7,long01,lane2,10.42,2,2,,0
+pairs-b,a2,short (men),lane3,5.47,2,2,,0
+pairs-b,a5,bob01,lane3,8.39,2,2,,0
+pairs-b,a8,short (men),lane3,11.1,2,2,,0
+pairs-c,a0,short (men),lane1,3.73,2,2,,0
+pairs-c,a3,bob01,lane1,6.72,2,2,,0
+pairs-c,a6,ponytail01,lane1,9.44,2,2,,0
+pairs-c,a1,short (men),lane2,4.57,2,2,,0
+pairs-c,a4,short (men),lane2,7.25,2,2,,0
+pairs-c,a7,short (men),lane2,9.97,2,2,,0
+pairs-c,a2,short (men),lane3,5.14,2,2,,0
+pairs-c,a5,short (men),lane3,8.19,2,2,,0
+pairs-c,a8,short (men),lane3,11.25,2,2,,0
+pairs-d,a0,short (men),lane1,3.43,2,2,,0
+pairs-d,a3,ponytail01,lane1,6.32,2,2,,0
+pairs-d,a6,bob01,lane1,9.03,2,2,,0
+pairs-d,a1,short (men),lane2,4.99,2,2,,0
+pairs-d,a4,short (men),lane2,7.58,2,2,,0
+pairs-d,a7,short (men),lane2,10.33,2,2,,0
+pairs-d,a2,long01,lane3,5.5,2,1,b2,0
+pairs-d,a5,short (men),lane3,7.99,2,2,,0
+pairs-d,a8,short (men),lane3,11.5,2,2,,0
+pairs-e,a0,long01,lane1,3.83,2,2,,0
+pairs-e,a3,long01,lane1,6.33,2,2,,0
+pairs-e,a6,long01,lane1,9.27,2,1,b6,0
+pairs-e,a1,ponytail01,lane2,4.2,2,2,,0
+pairs-e,a4,short (men),lane2,7.3,2,2,,0
+pairs-e,a7,ponytail01,lane2,10.15,2,2,,0
+pairs-e,a2,braid01,lane3,5.58,2,2,,0
+pairs-e,a5,bob01,lane3,8.04,2,2,,0
+pairs-e,a8,braid01,lane3,10.83,2,2,,0
+pairs-f,a0,long01,lane1,3.33,2,2,,0
+pairs-f,a3,short (men),lane1,6.42,2,2,,0
+pairs-f,a6,bob01,lane1,9.46,2,2,,0
+pairs-f,a1,ponytail01,lane2,4.24,2,2,,0
+pairs-f,a4,short (men),lane2,7.5,2,2,,0
+pairs-f,a7,short (men),lane2,10.49,2,2,,0
+pairs-f,a2,braid01,lane3,5.11,2,2,,0
+pairs-f,a5,long01,lane3,8.64,2,2,,0
+pairs-f,a8,ponytail01,lane3,10.73,2,2,,0
+pairs-g,a0,short (men),lane1,3.48,2,2,,0
+pairs-g,a3,bob01,lane1,6.81,2,2,,0
+pairs-g,a6,short (men),lane1,9.27,2,2,,0
+pairs-g,a1,ponytail01,lane2,4.42,2,2,,0
+pairs-g,a4,short (men),lane2,7.58,2,2,,0
+pairs-g,a7,short (men),lane2,10.17,2,2,,0
+pairs-g,a2,short (men),lane3,5.63,2,2,,0
+pairs-g,a5,short (men),lane3,8.28,2,2,,0
+pairs-g,a8,braid01,lane3,10.9,2,2,,0

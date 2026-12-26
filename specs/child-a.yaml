@@ -1,0 +1,39 @@
+name: child-a
+title: Fare gate, an adult with a 144 cm person on one ticket (synthetic)
+duration_s: 14.2
+fps: 12
+size: [960, 960]
+seed: 221
+camera: {pos: [4.0, 4.1, 3.2], look_at: [4.0, 6.0, 1.6], lens_mm: 20}
+room:
+  size: [8.0, 16.0]
+  height: 5.0
+  doors: [{wall: n, at: 4.0, width: 5.0}]
+  props:
+    - {type: gate, at: [2.75, 6.0], width: 0.9, length: 1.0}
+    - {type: gate, at: [4.0, 6.0], width: 0.9, length: 1.0}
+    - {type: gate, at: [5.25, 6.0], width: 0.9, length: 1.0}
+lines:
+  - {name: lane1, label: Lane 1, a: [2.3, 6.0], b: [3.2, 6.0], in_dir: up, tailgate_s: 1.5}
+  - {name: lane2, label: Lane 2, a: [3.55, 6.0], b: [4.45, 6.0], in_dir: up, tailgate_s: 1.5}
+  - {name: lane3, label: Lane 3, a: [4.8, 6.0], b: [5.7, 6.0], in_dir: up, tailgate_s: 1.5}
+analytics: {name: child-a, title: Fare gate (synthetic), camera: CAM 01, confidence: 30}
+people:
+  - {id: a0, start: {t: 0.15, at: [2.75, 2.6]}, steps: [{walk: [2.75, 14.0], speed: 0.98}], body: {sex: female, hair: long01, stature_cm: 154}}
+  - {id: b0, follow: {who: a0, gap_m: 0.6}, body: {sex: female, hair: ponytail01, race: asian, stature_cm: 144}}
+  - {id: a1, start: {t: 1.17, at: [4.0, 2.6]}, steps: [{walk: [4.0, 14.0], speed: 1.26}], body: {sex: female, hair: bob01, stature_cm: 162}}
+  - {id: b1, follow: {who: a1, gap_m: 0.6}, body: {sex: female, hair: braid01, race: asian, stature_cm: 144}}
+  - {id: a2, start: {t: 1.93, at: [5.25, 2.6]}, steps: [{walk: [5.25, 14.0], speed: 1.16}], body: {sex: male, stature_cm: 174}}
+  - {id: b2, follow: {who: a2, gap_m: 0.6}, body: {sex: female, hair: long01, race: asian, stature_cm: 144}}
+  - {id: a3, start: {t: 3.05, at: [2.75, 2.6]}, steps: [{walk: [2.75, 14.0], speed: 1.01}], body: {sex: female, hair: ponytail01, stature_cm: 158}}
+  - {id: b3, follow: {who: a3, gap_m: 0.6}, body: {sex: female, hair: bob01, race: asian, stature_cm: 144}}
+  - {id: a4, start: {t: 4.03, at: [4.0, 2.6]}, steps: [{walk: [4.0, 14.0], speed: 1.04}], body: {sex: male, stature_cm: 169}}
+  - {id: b4, follow: {who: a4, gap_m: 0.6}, body: {sex: female, hair: braid01, race: asian, stature_cm: 144}}
+  - {id: a5, start: {t: 4.72, at: [5.25, 2.6]}, steps: [{walk: [5.25, 14.0], speed: 1.15}], body: {sex: male, stature_cm: 148}}
+  - {id: b5, follow: {who: a5, gap_m: 0.6}, body: {sex: female, hair: long01, race: asian, stature_cm: 144}}
+  - {id: a6, start: {t: 6.02, at: [2.75, 2.6]}, steps: [{walk: [2.75, 14.0], speed: 1.19}], body: {sex: female, hair: ponytail01, stature_cm: 186}}
+  - {id: b6, follow: {who: a6, gap_m: 0.6}, body: {sex: female, hair: bob01, race: asian, stature_cm: 144}}
+  - {id: a7, start: {t: 6.96, at: [4.0, 2.6]}, steps: [{walk: [4.0, 14.0], speed: 1.25}], body: {sex: female, hair: braid01, stature_cm: 182}}
+  - {id: b7, follow: {who: a7, gap_m: 0.6}, body: {sex: female, hair: long01, race: asian, stature_cm: 144}}
+  - {id: a8, start: {t: 7.7, at: [5.25, 2.6]}, steps: [{walk: [5.25, 14.0], speed: 0.98}], body: {sex: female, hair: ponytail01, stature_cm: 171}}
+  - {id: b8, follow: {who: a8, gap_m: 0.6}, body: {sex: female, hair: bob01, race: asian, stature_cm: 144}}

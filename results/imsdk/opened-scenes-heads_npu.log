@@ -1,0 +1,15 @@
+mix-40: 9 tickets, 18 people, counted 18, alarms 9, wrong way 0
+  wrong: {'scene': 'cam-40', 'pass': 'a4', 'follower_hair': 'long01 (drawn)', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'b4'}
+cam-40: 9 tickets, 18 people, counted 17, alarms 8, wrong way 0
+  wrong: {'scene': 'tune-b', 'pass': 'a7', 'follower_hair': 'short (men)', 'lane': 'lane2', 't': 10.17, 'true': 2, 'counted': 1, 'missed': 'a7'}
+tune-b: 9 tickets, 18 people, counted 17, alarms 8, wrong way 0
+tune-c: 9 tickets, 18 people, counted 18, alarms 8, wrong way 1
+tune-n: 10 tickets, 10 people, counted 10, alarms 0, wrong way 0
+heads_npu: pairs right 34 of 36 (94 %)
+  follower bob01: 2 of 2
+  follower braid01: 2 of 2
+  follower long01: 3 of 3
+  follower long01 (drawn): 4 of 5
+  follower ponytail01: 4 of 4
+  follower short (men): 19 of 20
+heads_npu: normal passes with an extra person 0 of 10, people missed 0

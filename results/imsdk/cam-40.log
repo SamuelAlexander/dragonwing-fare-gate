@@ -1,0 +1,6 @@
+  wrong: {'scene': 'cam-40', 'pass': 'a1', 'follower_hair': 'long01 (drawn)', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+  wrong: {'scene': 'cam-40', 'pass': 'a4', 'follower_hair': 'long01 (drawn)', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'b4'}
+cam-40: 9 tickets, 18 people, counted 16, alarms 7, wrong way 0
+heads_imsdk: pairs right 7 of 9 (78 %)
+  follower long01 (drawn): 3 of 5
+  follower short (men): 4 of 4

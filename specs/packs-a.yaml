@@ -1,0 +1,45 @@
+name: packs-a
+title: Fare gate, normal traffic, everyone has a ticket (synthetic)
+duration_s: 12.2
+fps: 12
+size: [960, 960]
+seed: 206
+camera: {pos: [4.0, 4.1, 3.2], look_at: [4.0, 6.0, 1.6], lens_mm: 20}
+room:
+  size: [8.0, 16.0]
+  height: 5.0
+  doors: [{wall: n, at: 4.0, width: 5.0}]
+  props:
+    - {type: gate, at: [2.75, 6.0], width: 0.9, length: 1.0}
+    - {type: gate, at: [4.0, 6.0], width: 0.9, length: 1.0}
+    - {type: gate, at: [5.25, 6.0], width: 0.9, length: 1.0}
+lines:
+  - {name: lane1, label: Lane 1, a: [2.3, 6.0], b: [3.2, 6.0], in_dir: up, tailgate_s: 1.5}
+  - {name: lane2, label: Lane 2, a: [3.55, 6.0], b: [4.45, 6.0], in_dir: up, tailgate_s: 1.5}
+  - {name: lane3, label: Lane 3, a: [4.8, 6.0], b: [5.7, 6.0], in_dir: up, tailgate_s: 1.5}
+analytics: {name: packs-a, title: Fare gate (synthetic), camera: CAM 01, confidence: 30}
+people:
+  - {id: a0, start: {t: 0.16, at: [4.0, 2.6]}, steps: [{walk: [4.0, 14.0], speed: 1.21}], body: {sex: male, stature_cm: 184}}
+  - {id: a1, start: {t: 3.04, at: [4.0, 2.6]}, steps: [{walk: [4.0, 14.0], speed: 1.04}], body: {sex: male, stature_cm: 154}}
+  - {id: a2, start: {t: 6.03, at: [4.0, 2.6]}, steps: [{walk: [4.0, 14.0], speed: 1.02}], body: {sex: male, stature_cm: 165}}
+  - {id: s0, start: {t: 0.93, at: [5.13, 2.6]}, steps: [{walk: [5.13, 14.0], speed: 1.06}], body: {sex: female, hair: long01, stature_cm: 179}}
+  - {id: s1, start: {t: 3.71, at: [5.13, 2.6]}, steps: [{walk: [5.13, 14.0], speed: 1.23}], body: {sex: female, hair: ponytail01, stature_cm: 165}}
+  - {id: s2, start: {t: 6.7, at: [5.13, 2.6]}, steps: [{walk: [5.13, 14.0], speed: 1.02}], body: {sex: male, stature_cm: 170}}
+  - {id: q0, start: {t: 1.0, at: [2.75, 2.6]}, steps: [{walk: [2.75, 14.0], speed: 0.95}], body: {sex: male, stature_cm: 150}}
+  - {id: q1, follow: {who: q0, gap_m: 0.8}, body: {sex: male, stature_cm: 160}}
+  - {id: q2, follow: {who: q0, gap_m: 1.6}, body: {sex: male, stature_cm: 162}}
+  - {id: q3, follow: {who: q0, gap_m: 2.4}, body: {sex: female, hair: bob01, stature_cm: 173}}
+objects:
+  - {id: bag0, type: suitcase, carried_by: s0, hand: right, hold_m: 0.3, drop_t: 11.9, set_down_s: 0.15, rgb: [0.14, 0.35, 0.50]}
+  - {id: bag1, type: suitcase, carried_by: s1, hand: right, hold_m: 0.3, drop_t: 11.9, set_down_s: 0.15, rgb: [0.76, 0.36, 0.35]}
+  - {id: bag2, type: suitcase, carried_by: s2, hand: right, hold_m: 0.3, drop_t: 11.9, set_down_s: 0.15, rgb: [0.41, 0.28, 0.39]}
+  - {id: pack0, type: backpack, carried_by: a0, rgb: [0.19, 0.21, 0.13]}
+  - {id: pack1, type: backpack, carried_by: a1, rgb: [0.40, 0.22, 0.10]}
+  - {id: pack2, type: backpack, carried_by: a2, rgb: [0.15, 0.39, 0.32]}
+  - {id: pack3, type: backpack, carried_by: s0, rgb: [0.47, 0.04, 0.15]}
+  - {id: pack4, type: backpack, carried_by: s1, rgb: [0.43, 0.19, 0.05]}
+  - {id: pack5, type: backpack, carried_by: s2, rgb: [0.18, 0.37, 0.23]}
+  - {id: pack6, type: backpack, carried_by: q0, rgb: [0.40, 0.14, 0.27]}
+  - {id: pack7, type: backpack, carried_by: q1, rgb: [0.43, 0.25, 0.12]}
+  - {id: pack8, type: backpack, carried_by: q2, rgb: [0.40, 0.14, 0.25]}
+  - {id: pack9, type: backpack, carried_by: q3, rgb: [0.44, 0.28, 0.09]}

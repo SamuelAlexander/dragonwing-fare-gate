@@ -1,0 +1,16 @@
+# Juelich TUNING runs (1AM020 1AM030 1PM030 1PM040 2AM030 2AM040), real people filmed from straight above, 8-bit heads on the NPU. Not used to tune.
+== old counter (d908ac3)
+  pairs 0-0.4 m: 3 of 7
+  pairs 0.4-0.5 m: 3 of 16
+  pairs 0.5-0.6 m: 8 of 29
+heads_npu: 150 true, 90 counted, 62 missed, 2 extra (1.3 per 100), close pairs 14 of 52 (27 %)
+== new counter, a hidden head matched at its estimated crossing time
+  pairs 0-0.4 m: 5 of 7
+  pairs 0.4-0.5 m: 5 of 16
+  pairs 0.5-0.6 m: 11 of 29
+heads_npu: 150 true, 109 counted, 46 missed, 5 extra (3.3 per 100), close pairs 21 of 52 (40 %)
+== new counter, a hidden head matched at the time it was counted, up to 0.6 s late (matching window 0.5 s)
+  pairs 0-0.4 m: 4 of 7
+  pairs 0.4-0.5 m: 6 of 16
+  pairs 0.5-0.6 m: 12 of 29
+heads_npu: 150 true, 109 counted, 47 missed, 6 extra (4.0 per 100), close pairs 22 of 52 (42 %)

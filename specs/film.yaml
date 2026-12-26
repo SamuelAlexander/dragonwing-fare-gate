@@ -1,0 +1,34 @@
+name: film
+title: Fare gate, the video's scene, staged (synthetic)
+duration_s: 13.0
+fps: 24
+size: [2160, 2970]      # the middle 2160 x 2160 is the view of every test scene, and all the app sees; the rest is for the 9:16 video
+seed: 301
+camera: {pos: [4.0, 4.1, 3.2], look_at: [4.0, 6.0, 1.6], lens_mm: 20, sensor_mm: 49.5}      # Blender fits the sensor to the longer side: 36 mm x 2970 / 2160
+room:
+  size: [8.0, 16.0]
+  height: 5.0
+  doors: [{wall: n, at: 4.0, width: 5.0}]
+  props:
+    - {type: gate, at: [2.75, 6.0], width: 0.9, length: 1.0, flaps: [[5.95, 7.27], [9.65, 10.97]]}
+    - {type: gate, at: [4.0, 6.0], width: 0.9, length: 1.0, flaps: [[2.45, 4.23], [6.45, 8.64], [10.35, 11.67]]}
+    - {type: gate, at: [5.25, 6.0], width: 0.9, length: 1.0, flaps: [[5.35, 6.67], [9.45, 11.23]]}
+lines:
+  - {name: lane1, label: Lane 1, a: [2.3, 6.0], b: [3.2, 6.0], in_dir: up, tailgate_s: 1.5}
+  - {name: lane2, label: Lane 2, a: [3.55, 6.0], b: [4.45, 6.0], in_dir: up, tailgate_s: 1.5}
+  - {name: lane3, label: Lane 3, a: [4.8, 6.0], b: [5.7, 6.0], in_dir: up, tailgate_s: 1.5}
+analytics: {name: film, title: Fare gate (synthetic), camera: CAM 01, confidence: 30}
+people:
+  - {id: a0, start: {t: 0.0, at: [4.0, 2.6]}, steps: [{walk: [4.0, 14.0], speed: 1.1}], body: {sex: male, stature_cm: 178}}
+  - {id: b0, follow: {who: a0, gap_m: 0.5}, body: {sex: male, stature_cm: 171}}
+  - {id: s0, start: {t: 2.9, at: [5.25, 2.6]}, steps: [{walk: [5.25, 14.0], speed: 1.1}], body: {sex: male, stature_cm: 175}}
+  - {id: a1, start: {t: 3.5, at: [2.75, 2.6]}, steps: [{walk: [2.75, 14.0], speed: 1.1}], body: {sex: female, hair: ponytail01, stature_cm: 166}}
+  - {id: q0, start: {t: 4.0, at: [4.0, 2.6]}, steps: [{walk: [4.0, 14.0], speed: 1.1}], body: {sex: female, hair: bob01, stature_cm: 168}}
+  - {id: q1, follow: {who: q0, gap_m: 0.95}, body: {sex: male, stature_cm: 176}}
+  - {id: a3, start: {t: 7.2, at: [2.75, 2.6]}, steps: [{walk: [2.75, 14.0], speed: 1.1}], body: {sex: male, stature_cm: 170}}
+  - {id: a2, start: {t: 7.0, at: [5.25, 2.6]}, steps: [{walk: [5.25, 14.0], speed: 1.1}], body: {sex: male, stature_cm: 177}}
+  - {id: b2, follow: {who: a2, gap_m: 0.5}, body: {sex: female, hair: ponytail01, stature_cm: 167}}
+  - {id: a4, start: {t: 7.9, at: [4.0, 2.6]}, steps: [{walk: [4.0, 14.0], speed: 1.1}], body: {sex: female, hair: braid01, stature_cm: 165}}
+objects:
+  - {id: bag0, type: suitcase, carried_by: s0, hand: right, hold_m: 0.3, drop_t: 12.7, set_down_s: 0.15, rgb: [0.75, 0.35, 0.12]}
+  - {id: pack0, type: backpack, carried_by: a1, rgb: [0.05, 0.12, 0.3]}

@@ -1,0 +1,10 @@
+scene,pass,follower_hair,lane,t,true,counted,missed,extra
+child-a,a0,ponytail01,lane1,3.92,2,2,,0
+child-a,a3,bob01,lane1,6.75,2,2,,0
+child-a,a6,bob01,lane1,9.31,2,2,,0
+child-a,a1,braid01,lane2,4.35,2,2,,0
+child-a,a4,braid01,lane2,7.66,2,2,,0
+child-a,a7,long01,lane2,10.12,2,1,b7,0
+child-a,a2,long01,lane3,5.29,2,2,,0
+child-a,a5,long01,lane3,8.06,2,2,,0
+child-a,a8,bob01,lane3,11.5,2,2,,0

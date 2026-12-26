@@ -1,0 +1,28 @@
+== close_beauty heads_npu
+   {'line': 'gates', 't': 7.956, 'people': 'a1+b1', 'gap_s': 0.5, 'true': 2, 'counted': 2}
+   {'line': 'gates', 't': 19.956, 'people': 'a2+b2', 'gap_s': 0.38, 'true': 2, 'counted': 1}
+   {'line': 'gates', 't': 31.956, 'people': 'a3+b3', 'gap_s': 0.31, 'true': 2, 'counted': 1}
+   {'line': 'gates', 't': 45.448, 'people': 'a4+b4', 'gap_s': 0.56, 'true': 2, 'counted': 2}
+   {'line': 'gates', 't': 55.956, 'people': 'a5+b5', 'gap_s': 0.5, 'true': 2, 'counted': 2}
+pairs right 3 of 5; singles right 0 of 0, singles over-counted 0
+== close_beauty person
+   {'line': 'gates', 't': 7.956, 'people': 'a1+b1', 'gap_s': 0.5, 'true': 2, 'counted': 1}
+   {'line': 'gates', 't': 19.956, 'people': 'a2+b2', 'gap_s': 0.38, 'true': 2, 'counted': 1}
+   {'line': 'gates', 't': 31.956, 'people': 'a3+b3', 'gap_s': 0.31, 'true': 2, 'counted': 1}
+   {'line': 'gates', 't': 45.448, 'people': 'a4+b4', 'gap_s': 0.56, 'true': 2, 'counted': 2}
+   {'line': 'gates', 't': 55.956, 'people': 'a5+b5', 'gap_s': 0.5, 'true': 2, 'counted': 2}
+pairs right 2 of 5; singles right 0 of 0, singles over-counted 0
+== close_beauty_r5 heads_npu
+   {'line': 'gates', 't': 7.956, 'people': 'a1+b1', 'gap_s': 0.5, 'true': 2, 'counted': 1}
+   {'line': 'gates', 't': 19.956, 'people': 'a2+b2', 'gap_s': 0.38, 'true': 2, 'counted': 1}
+   {'line': 'gates', 't': 31.956, 'people': 'a3+b3', 'gap_s': 0.31, 'true': 2, 'counted': 2}
+   {'line': 'gates', 't': 45.448, 'people': 'a4+b4', 'gap_s': 0.56, 'true': 2, 'counted': 2}
+   {'line': 'gates', 't': 55.956, 'people': 'a5+b5', 'gap_s': 0.5, 'true': 2, 'counted': 2}
+pairs right 3 of 5; singles right 0 of 0, singles over-counted 0
+== close_beauty_r5 person
+   {'line': 'gates', 't': 7.956, 'people': 'a1+b1', 'gap_s': 0.5, 'true': 2, 'counted': 1}
+   {'line': 'gates', 't': 19.956, 'people': 'a2+b2', 'gap_s': 0.38, 'true': 2, 'counted': 1}
+   {'line': 'gates', 't': 31.956, 'people': 'a3+b3', 'gap_s': 0.31, 'true': 2, 'counted': 2}
+   {'line': 'gates', 't': 45.448, 'people': 'a4+b4', 'gap_s': 0.56, 'true': 2, 'counted': 4}
+   {'line': 'gates', 't': 55.956, 'people': 'a5+b5', 'gap_s': 0.5, 'true': 2, 'counted': 2}
+pairs right 2 of 5; singles right 0 of 0, singles over-counted 0

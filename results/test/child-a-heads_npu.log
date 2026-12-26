@@ -1,0 +1,7 @@
+  wrong: {'scene': 'child-a', 'pass': 'a7', 'follower_hair': 'long01', 'lane': 'lane2', 't': 10.12, 'true': 2, 'counted': 1, 'missed': 'b7'}
+child-a: 9 tickets, 18 people, counted 17, alarms 8, wrong way 0
+heads_npu: pairs right 8 of 9 (89 %)
+  follower bob01: 3 of 3
+  follower braid01: 2 of 2
+  follower long01: 2 of 3
+  follower ponytail01: 1 of 1

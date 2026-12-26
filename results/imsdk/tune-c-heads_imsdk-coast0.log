@@ -1,0 +1,6 @@
+== heads_imsdk, coast 0
+  wrong: {'scene': 'tune-c', 'pass': 'a5', 'follower_hair': 'ponytail01', 'lane': 'lane3', 't': 8.33, 'true': 2, 'counted': 1, 'missed': 'a5'}
+tune-c: 9 tickets, 18 people, counted 17, alarms 8, wrong way 0
+heads_imsdk: pairs right 8 of 9 (89 %)
+  follower ponytail01: 1 of 2
+  follower short (men): 7 of 7

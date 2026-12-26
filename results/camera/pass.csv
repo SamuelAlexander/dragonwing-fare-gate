@@ -1,0 +1,33 @@
+camera_h_m,pair,gap_m,visible_from_d_m,seconds_visible_before_under
+2.6,same height,0.3,0.8,0.73
+2.6,same height,0.5,1.7,1.55
+2.6,5 cm shorter,0.3,0.61,0.55
+2.6,5 cm shorter,0.5,1.33,1.21
+2.6,15 cm shorter,0.3,0.38,0.35
+2.6,15 cm shorter,0.5,0.87,0.79
+2.6,35 cm shorter,0.3,0.17,0.15
+2.6,35 cm shorter,0.5,0.44,0.4
+3.0,same height,0.3,1.19,1.08
+3.0,same height,0.5,2.49,2.26
+3.0,5 cm shorter,0.3,0.93,0.85
+3.0,5 cm shorter,0.5,1.97,1.79
+3.0,15 cm shorter,0.3,0.61,0.55
+3.0,15 cm shorter,0.5,1.32,1.2
+3.0,35 cm shorter,0.3,0.31,0.28
+3.0,35 cm shorter,0.5,0.73,0.66
+3.5,same height,0.3,1.69,1.54
+3.5,same height,0.5,3.49,3.17
+3.5,5 cm shorter,0.3,1.33,1.21
+3.5,5 cm shorter,0.5,2.77,2.52
+3.5,15 cm shorter,0.3,0.9,0.82
+3.5,15 cm shorter,0.5,1.9,1.73
+3.5,35 cm shorter,0.3,0.5,0.45
+3.5,35 cm shorter,0.5,1.09,0.99
+4.0,same height,0.3,2.19,1.99
+4.0,same height,0.5,4.49,4.08
+4.0,5 cm shorter,0.3,1.73,1.57
+4.0,5 cm shorter,0.5,3.57,3.25
+4.0,15 cm shorter,0.3,1.18,1.07
+4.0,15 cm shorter,0.5,2.47,2.25
+4.0,35 cm shorter,0.3,0.68,0.62
+4.0,35 cm shorter,0.5,1.46,1.33

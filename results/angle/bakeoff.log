@@ -1,0 +1,47 @@
+== cam-20 heads
+  wrong: {'scene': 'cam-20', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+cam-20: 9 tickets, 18 people, counted 17, alarms 8, wrong way 0
+heads_npu: pairs right 8 of 9 (89 %)
+== cam-20 person
+  wrong: {'scene': 'cam-20', 'pass': 'a0', 'lane': 'lane1', 't': 3.88, 'true': 2, 'counted': 3, 'extra': 1}
+  wrong: {'scene': 'cam-20', 'pass': 'a3', 'lane': 'lane1', 't': 6.69, 'true': 2, 'counted': 3, 'extra': 1}
+  wrong: {'scene': 'cam-20', 'pass': 'a6', 'lane': 'lane1', 't': 9.69, 'true': 2, 'counted': 4, 'extra': 2}
+  wrong: {'scene': 'cam-20', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 3, 'extra': 1}
+  wrong: {'scene': 'cam-20', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'a4'}
+  wrong: {'scene': 'cam-20', 'pass': 'a7', 'lane': 'lane2', 't': 10.14, 'true': 2, 'counted': 4, 'extra': 2}
+  wrong: {'scene': 'cam-20', 'pass': 'a2', 'lane': 'lane3', 't': 5.47, 'true': 2, 'counted': 3, 'extra': 1}
+  wrong: {'scene': 'cam-20', 'pass': 'a5', 'lane': 'lane3', 't': 8.52, 'true': 2, 'counted': 3, 'extra': 1}
+  wrong: {'scene': 'cam-20', 'pass': 'a8', 'lane': 'lane3', 't': 11.36, 'true': 2, 'counted': 3, 'extra': 1}
+cam-20: 9 tickets, 18 people, counted 27, alarms 14, wrong way 2
+person_npu: pairs right 0 of 9 (0 %)
+== pairs-a heads
+  wrong: {'scene': 'pairs-a', 'pass': 'a3', 'lane': 'lane1', 't': 6.69, 'true': 2, 'counted': 1, 'missed': 'b3'}
+  wrong: {'scene': 'pairs-a', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+  wrong: {'scene': 'pairs-a', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'b4'}
+  wrong: {'scene': 'pairs-a', 'pass': 'a8', 'lane': 'lane3', 't': 11.36, 'true': 2, 'counted': 1, 'missed': 'a8'}
+pairs-a: 9 tickets, 18 people, counted 14, alarms 5, wrong way 0
+heads_npu: pairs right 5 of 9 (56 %)
+== pairs-a person
+  wrong: {'scene': 'pairs-a', 'pass': 'a3', 'lane': 'lane1', 't': 6.69, 'true': 2, 'counted': 4, 'extra': 2}
+  wrong: {'scene': 'pairs-a', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'b4'}
+  wrong: {'scene': 'pairs-a', 'pass': 'a7', 'lane': 'lane2', 't': 10.14, 'true': 2, 'counted': 4, 'extra': 2}
+pairs-a: 9 tickets, 18 people, counted 21, alarms 10, wrong way 0
+person_npu: pairs right 6 of 9 (67 %)
+== cam-90 heads
+  wrong: {'scene': 'cam-90', 'pass': 'a6', 'lane': 'lane1', 't': 9.69, 'true': 2, 'counted': 4, 'extra': 2}
+  wrong: {'scene': 'cam-90', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'a1'}
+  wrong: {'scene': 'cam-90', 'pass': 'a7', 'lane': 'lane2', 't': 10.14, 'true': 2, 'counted': 3, 'extra': 1}
+  wrong: {'scene': 'cam-90', 'pass': 'a5', 'lane': 'lane3', 't': 8.52, 'true': 2, 'counted': 3, 'extra': 1}
+cam-90: 9 tickets, 18 people, counted 21, alarms 9, wrong way 0
+heads_npu: pairs right 5 of 9 (56 %)
+== cam-90 person
+  wrong: {'scene': 'cam-90', 'pass': 'a0', 'lane': 'lane1', 't': 3.88, 'true': 2, 'counted': 3, 'extra': 1}
+  wrong: {'scene': 'cam-90', 'pass': 'a3', 'lane': 'lane1', 't': 6.69, 'true': 2, 'counted': 3, 'extra': 1}
+  wrong: {'scene': 'cam-90', 'pass': 'a6', 'lane': 'lane1', 't': 9.69, 'true': 2, 'counted': 3, 'extra': 1}
+  wrong: {'scene': 'cam-90', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'a1'}
+  wrong: {'scene': 'cam-90', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'missed': 'a4+b4'}
+  wrong: {'scene': 'cam-90', 'pass': 'a7', 'lane': 'lane2', 't': 10.14, 'true': 2, 'counted': 1, 'missed': 'a7'}
+  wrong: {'scene': 'cam-90', 'pass': 'a5', 'lane': 'lane3', 't': 8.52, 'true': 2, 'counted': 3, 'extra': 1}
+  wrong: {'scene': 'cam-90', 'pass': 'a8', 'lane': 'lane3', 't': 11.36, 'true': 2, 'counted': 3, 'extra': 1}
+cam-90: 9 tickets, 18 people, counted 19, alarms 9, wrong way 0
+person_npu: pairs right 1 of 9 (11 %)

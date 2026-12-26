@@ -1,0 +1,42 @@
+id	claim	kind	source	match	how
+h1	1 hour	estimate	-	-	my own run of the steps, 24 Dec 2026; the container download depends on the connection
+dl	4 GB	estimate	-	-	size of the qimsdk-python image; check with docker images on the board
+two	2 people	config	samples/two-on-one-ticket/taps.jsonl	-	what the scene shows: 1 ticket, 2 people
+g2a	52 of 54	measured	results/test/pairs-heads_imsdk.log	52 of 54	scripts/score_app.py, pairs-b to -g
+twin	50 of 54	measured	results/test/long-heads_imsdk.log	50 of 54	scripts/score_app.py, long-b to -g
+g2a-al	52 alerts	derived	results/test/app-alerts.csv	-	9+9+8+8+9+9, pairs-b to -g
+tw-al	50 alerts	derived	results/test/app-alerts.csv	-	8+9+8+7+9+9, long-b to -g
+cam-h	3.2 m	config	scripts/make_specs.py	3.2 m up	camera of the test scenes
+cam-a	40 degrees	config	scripts/make_specs.py	40 degrees down	camera of the test scenes
+cam-d	1.9 m	config	scripts/make_specs.py	1.9 m before	camera of the test scenes
+late7	7.00 s	measured	results/imsdk/readme-steps.log	7.00 s	the sample's pass that the app got wrong
+t188	1.88 s	measured	results/imsdk/readme-steps.log	1.88 s	scripts/run_sample.sh two-on-one-ticket, on the IQ-9075
+fr170	170 frames	measured	results/imsdk/readme-steps.log	170 frames	the same run
+coast	9 frames	config	app/counter.py	coast: int = 9	a hidden head still counts
+late	0.4 s	config	app/gates.py	late_s: float = 0.4	the wait before an alert
+fps12	12 frames	config	scripts/make_specs.py	FPS = 12	the clips' frame rate
+gap5	0.5 m	config	scripts/make_specs.py	0.5, "40"	the pairs' gap in the test scenes
+fa0	0 false alarms	measured	results/test/normal-heads_imsdk.log	alarms 0	normal-a to -e; packs-a-heads_imsdk.log says the same
+ch	8 of 9	measured	results/test/child-a-heads_imsdk.log	8 of 9	child-a, one run
+cm144	144 cm	config	scripts/make_specs.py	144 cm	body height in child-a
+g2b	300 of 989	measured	results/real/all.log	300 of 989	scripts/score_real.py, 100 runs
+g2bp	30 %	measured	results/real/all.log	30 %	the same
+miss37	37 %	derived	results/real/all.log	-	914 missed of 2452
+gap4	0.4 m	config	scripts/make_specs.py	0.4, 0.3 and 0.25 m	gap test
+gap3	0.3 m	config	scripts/make_specs.py	0.4, 0.3 and 0.25 m	gap test
+cm19	19 cm	derived	specs/gap-40.yaml	-	b1 174 cm, a1 155 cm
+two6	6 frames	measured	results/test/gap-two-heads.log	found in 6 frames	scripts/two_heads.py
+two4	4 scattered frames	measured	results/test/gap-two-heads.log	found in 4 frames	scripts/two_heads.py
+w17	17 of 17	measured	results/test/hair-twins.log	caught 17 against 14	scripts/hair_twins.py
+w14	14 of 17	measured	results/test/hair-twins.log	caught 17 against 14	scripts/hair_twins.py
+lb85	85 %	derived	results/test/pairs-heads_imsdk.log	-	bob 6 of 6 and long 5 of 7: 11 of 13
+cm17	17 cm	measured	results/angle/height.log	(sd) 17 cm	scripts/height_check.py
+px	640 frame	config	scripts/draw.py	DET, HOLD = 1080, 640	detection size
+fb	775 of 783	measured	results/film-boxes.log	775 of 783	scripts/film_boxes.py on the video's scene: boxes on a head, by the renderer's masks; staged, no test
+g25	7 of 9	measured	results/test/gap-25-heads_imsdk.log	pairs right 7 of 9	scripts/score_app.py, touching (0.25 m)
+g30	6 of 9	measured	results/test/gap-30-heads_imsdk.log	pairs right 6 of 9	scripts/score_app.py, 0.3 m apart
+vid	22.4 s	config	scripts/film.py	22.4 s	the length of the video: the sum of SHOTS
+x31	3.1 people	measured	results/real/all.log	3.1 per 100	scripts/score_real.py over all 100 runs
+5of7	5 of 7	measured	results/test/pairs-heads_imsdk.log	long01: 5 of 7	scripts/score_app.py
+11of13	11 of 13	derived	results/test/pairs-heads_imsdk.log	-	bob 6 of 6 and long 5 of 7
+fov	84 degrees	derived	results/pass-marks.md	-	20 mm lens on a 36 mm sensor: 2 atan(18 / 20)

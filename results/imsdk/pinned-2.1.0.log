@@ -1,0 +1,43 @@
+== start_container
+webcam node: /dev/video0 (MX Brio)
+webcam node: /dev/video1 (MX Brio)
+2cf379a5c71ba2433ac0c9251d1fa6584e259fd38e96543115ce373fc94bce48
+started qimsdk-gate; enter with: docker exec -it qimsdk-gate bash
+exit 0
+artifacts.codelinaro.org/iot-solutions-microservices/qimsdk-python:2.1.0 sha256:92fe270aeda45040d20d500a299d0b24114beadd824bd4873cd7bb724a799f4e
+== suitcases, from the file
+   5.17 s  pass: 1 ticket, 1 person (lane3)
+   5.58 s  pass: 1 ticket, 1 person (lane2)
+   8.00 s  pass: 1 ticket, 1 person (lane3)
+   8.58 s  pass: 1 ticket, 1 person (lane2)
+   9.00 s  pass: 4 tickets, 4 people (lane1)
+  10.83 s  pass: 1 ticket, 1 person (lane3)
+  11.53 s  pass: 1 ticket, 1 person (lane2)
+samples/suitcases/clip.mp4: 137 frames in 1.85 s, first-frame setup included; Python 2.4 ms a frame; errors 0
+exit 0
+== staff-zone --live, with a subscriber
+   4.08 s  mismatch: 1 ticket, 2 people (lane1)
+   5.17 s  pass: 1 ticket, 2 people (lane1)
+   5.83 s  mismatch: 1 ticket, 2 people (lane2)
+   6.50 s  mismatch: 1 ticket, 2 people (lane3)
+   6.50 s  pass: 1 ticket, 2 people (lane2)
+   6.83 s  zone_enter: 2 people in Staff only
+   7.58 s  pass: 1 ticket, 2 people (lane3)
+   7.83 s  mismatch: 1 ticket, 2 people (lane1)
+   8.08 s  mismatch: 1 ticket, 2 people (lane2)
+   8.50 s  pass: 1 ticket, 2 people (lane1)
+   9.25 s  pass: 1 ticket, 2 people (lane2)
+   9.58 s  mismatch: 1 ticket, 2 people (lane3)
+  10.00 s  mismatch: 1 ticket, 2 people (lane1)
+  10.17 s  pass: 1 ticket, 2 people (lane3)
+  11.00 s  mismatch: 1 ticket, 2 people (lane2)
+  11.08 s  pass: 1 ticket, 2 people (lane1)
+  11.67 s  mismatch: 1 ticket, 2 people (lane3)
+  12.08 s  pass: 1 ticket, 2 people (lane2)
+  12.75 s  pass: 1 ticket, 2 people (lane3)
+  14.00 s  zone_clear: Staff only clear
+samples/staff-zone/clip.mp4: 169 frames in 15.13 s, first-frame setup included; Python 3.0 ms a frame; errors 0
+exit 0
+MQTT: 30 messages, 0 broken; 20 events on the wire, 20 in events.jsonl, same: True
+qimsdk-gate
+0

@@ -1,0 +1,7 @@
+# Sources, not published: check-brand skips them
+# pictures placed inside the diagram, which carries the mark
+images/src/
+# the diagram before the mark is added
+media/how-it-works-raw.png
+# review sheets and rough cuts, never published
+media/rough/

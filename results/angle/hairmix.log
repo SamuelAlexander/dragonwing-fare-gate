@@ -1,0 +1,28 @@
+== mix-54 heads_ml
+  wrong: {'scene': 'mix-54', 'pass': 'a3', 'lane': 'lane1', 't': 6.69, 'true': 2, 'counted': 1, 'missed': 'b3'}
+  wrong: {'scene': 'mix-54', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+  wrong: {'scene': 'mix-54', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'b4'}
+  wrong: {'scene': 'mix-54', 'pass': 'a7', 'lane': 'lane2', 't': 10.14, 'true': 2, 'counted': 1, 'missed': 'b7'}
+mix-54: 9 tickets, 18 people, counted 14, alarms 5, wrong way 0
+heads_ml: pairs right 5 of 9 (56 %)
+mix-54: detected center off by 0.3, -3.0 px, width 1.09 of the assumed 0.26 m; false heads over 0.35: 11 in 168 frames
+  least seen: b7 0 %, b3 4 %, b1 22 %, b4 41 %, a0 79 %, b8 90 %
+== mix-54 fuse1-50
+  wrong: {'scene': 'mix-54', 'pass': 'a3', 'lane': 'lane1', 't': 6.69, 'true': 2, 'counted': 1, 'missed': 'b3'}
+  wrong: {'scene': 'mix-54', 'pass': 'a1', 'lane': 'lane2', 't': 4.25, 'true': 2, 'counted': 1, 'missed': 'b1'}
+  wrong: {'scene': 'mix-54', 'pass': 'a4', 'lane': 'lane2', 't': 7.72, 'true': 2, 'counted': 1, 'missed': 'b4'}
+  wrong: {'scene': 'mix-54', 'pass': 'a7', 'lane': 'lane2', 't': 10.14, 'true': 2, 'counted': 1, 'missed': 'b7'}
+mix-54: 9 tickets, 18 people, counted 14, alarms 5, wrong way 0
+fuse1-50: pairs right 5 of 9 (56 %)
+mix-54: detected center off by 0.3, -3.0 px, width 1.09 of the assumed 0.26 m; false heads over 0.35: 61 in 168 frames
+  least seen: b7 4 %, b3 7 %, b1 22 %, b4 41 %, a0 79 %, b8 90 %
+== mix-40 heads_ml
+mix-40: 9 tickets, 18 people, counted 18, alarms 9, wrong way 0
+heads_ml: pairs right 9 of 9 (100 %)
+mix-40: detected center off by 0.1, -4.6 px, width 1.04 of the assumed 0.26 m; false heads over 0.35: 3 in 168 frames
+  least seen: b7 28 %, b1 35 %, b3 48 %, b4 76 %, a0 86 %, a7 96 %
+== mix-40 fuse1-50
+mix-40: 9 tickets, 18 people, counted 18, alarms 9, wrong way 0
+fuse1-50: pairs right 9 of 9 (100 %)
+mix-40: detected center off by 0.1, -4.5 px, width 1.04 of the assumed 0.26 m; false heads over 0.35: 15 in 168 frames
+  least seen: b7 28 %, b1 39 %, b3 48 %, b4 76 %, a0 89 %, a4 100 %

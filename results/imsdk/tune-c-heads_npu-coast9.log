@@ -1,0 +1,7 @@
+== heads_npu, coast 9
+  wrong: {'scene': 'tune-c', 'pass': 'a4', 'follower_hair': 'short (men)', 'lane': 'lane2', 't': 7.52, 'true': 2, 'counted': 3, 'extra': 1}
+  wrong: {'scene': 'tune-c', 'pass': 'a5', 'follower_hair': 'ponytail01', 'lane': 'lane3', 't': 8.33, 'true': 2, 'counted': 1, 'missed': 'a5'}
+tune-c: 9 tickets, 18 people, counted 18, alarms 7, wrong way 1
+heads_npu: pairs right 7 of 9 (78 %)
+  follower ponytail01: 1 of 2
+  follower short (men): 6 of 7

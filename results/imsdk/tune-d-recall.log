@@ -1,0 +1,6 @@
+tune-d leader: 225 heads, seen at 0.1: 99 %, 0.2: 99 %, 0.35: 96 %, 0.5: 94 %
+tune-d follower: 236 heads, seen at 0.1: 97 %, 0.2: 96 %, 0.35: 95 %, 0.5: 93 %
+tune-d short hair: 15 people, 383 heads, seen at 0.1: 98 %, 0.2: 97 %, 0.35: 96 %, 0.5: 95 %
+tune-d long hair: 3 people, 78 heads, seen at 0.1: 99 %, 0.2: 97 %, 0.35: 92 %, 0.5: 87 %
+tune-d: detected center off by -1.5, -4.9 px, width 1.06 of the assumed 0.26 m; false heads over 0.35: 5 in 169 frames
+  least seen: b4 80 %, b5 82 %, a8 84 %, b7 96 %, a0 96 %, a4 96 %
