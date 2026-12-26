@@ -1,0 +1,40 @@
+== A: --reader, nobody taps
+exit 0
+samples/staff-zone/clip.mp4: 169 frames in 15.12 s, first-frame setup included; Python 2.9 ms a frame; errors 0
+broker (new messages): 0 taps (sample has 9), 27 events
+{'mismatch: 0 tickets, 1 person': 7, 'mismatch: 0 tickets, 2 people': 9, 'pass: 0 tickets, 2 people': 9, 'zone_enter: 2 people in Staff only': 1, 'zone_clear: Staff only clear': 1}
+== B: --reader, a separate program taps as the gate's reader
+exit 0
+playing: send your taps to faregate/tap
+   4.08 s  mismatch: 1 ticket, 2 people (lane1)
+   5.17 s  pass: 1 ticket, 2 people (lane1)
+   5.83 s  mismatch: 1 ticket, 2 people (lane2)
+   6.50 s  mismatch: 1 ticket, 2 people (lane3)
+   6.50 s  pass: 1 ticket, 2 people (lane2)
+   6.83 s  zone_enter: 2 people in Staff only
+   7.58 s  pass: 1 ticket, 2 people (lane3)
+   7.83 s  mismatch: 1 ticket, 2 people (lane1)
+   8.08 s  mismatch: 1 ticket, 2 people (lane2)
+   8.50 s  pass: 1 ticket, 2 people (lane1)
+   9.25 s  pass: 1 ticket, 2 people (lane2)
+   9.58 s  mismatch: 1 ticket, 2 people (lane3)
+  10.00 s  mismatch: 1 ticket, 2 people (lane1)
+  10.25 s  pass: 1 ticket, 2 people (lane3)
+  11.00 s  mismatch: 1 ticket, 2 people (lane2)
+  11.08 s  pass: 1 ticket, 2 people (lane1)
+  11.67 s  mismatch: 1 ticket, 2 people (lane3)
+  12.08 s  pass: 1 ticket, 2 people (lane2)
+  12.75 s  pass: 1 ticket, 2 people (lane3)
+  14.00 s  zone_clear: Staff only clear
+samples/staff-zone/clip.mp4: 169 frames in 15.10 s, first-frame setup included; Python 2.9 ms a frame; errors 0
+broker (new messages): 9 taps (sample has 9), 20 events
+{'mismatch: 1 ticket, 2 people': 9, 'pass: 1 ticket, 2 people': 9, 'zone_enter: 2 people in Staff only': 1, 'zone_clear: Staff only clear': 1}
+== C: --live, as before
+exit 0
+samples/staff-zone/clip.mp4: 169 frames in 15.11 s, first-frame setup included; Python 2.9 ms a frame; errors 0
+broker (new messages): 9 taps (sample has 9), 20 events
+{'mismatch: 1 ticket, 2 people': 9, 'pass: 1 ticket, 2 people': 9, 'zone_enter: 2 people in Staff only': 1, 'zone_clear: Staff only clear': 1}
+== listeners
+LISTEN 0      100        127.0.0.1:1883       0.0.0.0:*          
+LISTEN 0      100            [::1]:1883          [::]:*          
+mosquitto version 2.0.18

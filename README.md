@@ -13,7 +13,7 @@ A camera counts heads, the gate counts tickets, and the app speaks up when they 
 
 ![A gate opens for one ticket. A man walks through and a second man follows close behind him. Two big counters read Ticket 1 and People 2, and the 2 turns red. Then the view widens to three gates, where a woman with a backpack, a man with a suitcase and two passengers with two tickets walk through and nothing is flagged](images/hero.gif)
 
-*A rendered scene, staged for the video and slowed to about half speed, with the head boxes and counts from my board. Over the whole scene, 775 of 783 boxes sit on a head. I left the wrong ones in, though most fall outside this crop. Heads without a box aren't in that count: the second man has none for a moment as he reaches the gate.*
+*A rendered scene, staged for the video and slowed to about half speed, with the head boxes and counts from my board. In the 183 pictures checked, 775 of 783 boxes sit on a head. I left the wrong ones in, though most fall outside this crop. Heads without a box aren't in that count: the second man briefly has none at the gate.*
 
 You have probably seen people slip through a fare gate, whether intentionally or by accident. The gate can't tell, because it counts tickets, not people.
 
@@ -23,9 +23,9 @@ If someone steps in close behind a paying passenger, the gate opens and closes o
 
 Counting people sounds easy, until two of them walk half a meter apart. From the front, the person behind disappears. So the question is: **can a camera still see two heads when two people try to look like one?**
 
-On rendered test scenes the app caught 52 of 54 such pairs and raised 52 alerts. With every woman in long loose hair it caught 50 of 54, with 50 alerts. Of the 13 followers with long or bob hair it caught 11 (85 %). It raised no false alarm in 60 normal passes, but an adult with a child on one ticket usually does raise the alert, and staff judge.
+On rendered test scenes the app caught 52 of 54 such pairs and raised 52 alerts. With every woman in long loose hair it caught 50 of 54, with 50 alerts. Of the 13 followers with long or bob hair it caught 11 (85 %). It raised no false alarm in 60 normal passes, but an adult with a child on one ticket usually does raise the alert (8 of 9 times with a 144 cm person), and staff judge.
 
-Two things are still open: I haven't tested close pairs of real people from this camera position, and the app only reads recorded clips, not a live camera.
+Two things are still open: I haven't tested close pairs of real people from this camera position, and the app reads only recorded clips.
 
 ## How it works
 
@@ -33,7 +33,7 @@ Two things are still open: I haven't tested close pairs of real people from this
 
 Three choices do most of the work:
 
-- **Count heads, not people.** When two people walk close together, a person detector tends to draw a box round both, and the feet of the second one are hidden. From behind and above, two heads stay apart.
+- **Count heads, not people.** When two people walk close together, a person detector tends to draw a box round both, and the feet of the second one are hidden. From behind and above, two heads usually stay apart.
 - **Put the camera behind the walkers**, 3.2 m up and 40 degrees down. The second person's head is in view, and faces mostly aren't.
 - **Compare with tickets, not with gate openings.** In a queue the gate stays open between two people who both paid. Counting openings would accuse the second one.
 
@@ -116,7 +116,7 @@ Use 2.1.0: it's the image I tested with. The `latest` tag moved to 2.2.0 on 23 D
 ./scripts/run_sample.sh two-on-one-ticket
 ```
 
-You get the events from Step 1, now from the video. My board took 1.88 s for the 170 frames, setup included.
+You get the events from Step 1, now from the video. My board took 1.88 s for the 170 frames, first-frame setup included.
 
 ![Three gates seen from behind. In the middle one two people passed on one ticket and the count is red. In the right one a woman with long hair follows a man and has no head box](results/test/catch-and-miss.jpg)
 
@@ -138,7 +138,7 @@ mosquitto_sub -h 127.0.0.1 -t 'faregate/#' -v
 ./scripts/run_sample.sh staff-zone --live
 ```
 
-This sample also has a staff-only area behind the right gate. Draw any polygon in `lanes.json` and the app reports when someone is in it:
+This sample also has a staff-only area behind the right gate. Draw any polygon in `lanes.json`, at head height like the lines, and the app reports when someone is in it:
 
 ![A pair walks through the right gate into an area marked on the floor. The area turns red and a label reads: Someone in: Staff only](images/staff-zone.gif)
 
@@ -166,7 +166,7 @@ The hard part is a head that vanishes. A taller person right behind can cover th
 
 I wrote down the pass marks and froze the settings before rendering the test scenes ([`results/pass-marks.md`](results/pass-marks.md)), then ran each test once. The 10 backpack passes came later: I set their mark before rendering them, but after the other 50 normal passes had scored 0 false alarms.
 
-Three scenes are in `samples/` to replay. The other clips and the renderer aren't in this repository, so you can't repeat the whole test from it. The log of every pass is in `results/test/`.
+Three scenes are in `samples/` to replay. The other clips and the renderer aren't in this repository, so you can't repeat the whole test from it. All results are in [`results/test-results.md`](results/test-results.md), the logs in `results/test/`.
 
 **Rendered people, through the app on the board**
 
@@ -174,7 +174,8 @@ Three scenes are in `samples/` to replay. The other clips and the renderer aren'
 |---|---|---|---|
 | Two people, 0.5 m apart, on the same ticket | **52 of 54 caught** | 52 | 49 |
 | The same walks, every woman with long loose hair | 50 of 54 caught | 50 | none |
-| Normal passes: suitcases, backpacks, queues, people alone. No prams or wheelchairs yet | **0 false alarms in 60** | 0 | at most 1 |
+| 50 normal passes: suitcases, queues, people alone. No prams or wheelchairs yet | **0 false alarms in 50** | 0 | at most 1 |
+| 10 more, everyone with a backpack | 0 false alarms in 10 | 0 | at most 1 in all 60 |
 | An adult with a 144 cm person close behind, on the same ticket. This is a true count, not an evader, so staff judge | 8 of 9 raised the alert | 8 | none |
 
 ![Ten people with backpacks walk through three gates, some also with a suitcase. Every panel shows as many people as tickets](images/backpacks.gif)
@@ -183,7 +184,7 @@ Three scenes are in `samples/` to replay. The other clips and the renderer aren'
 
 **Real people, filmed from straight above**
 
-I also tried 100 recordings of volunteers in a crowd experiment, the only real footage I found with close pairs and exact positions. The camera looks straight down, which is not the view this app is built for. **It failed**, as I had predicted in writing: 300 of 989 close pairs were right (30 %), 37 % of all people were missed, and it counted 3.1 people per 100 who weren't there, against a mark of 2. These runs went through the head model and the counter only, not the whole app.
+I also tried 100 recordings of volunteers in a crowd experiment, the only real footage I found with close pairs and exact positions. The camera looks straight down, which is not the view this app is built for. **It failed**, as I had predicted in writing: 300 of 989 close pairs were right (30 %, against a mark of 90 %), 37 % of all people were missed, and it counted 3.1 people per 100 who weren't there, against a mark of 2. A close pair here is two people in a row whose heads are 0.6 m apart or less as the second one crosses the line. These runs went through the head model and the counter only, not the whole app.
 
 ![Volunteers in green caps seen from straight above, squeezing through a gap. Red rings mark the heads the model did not find: eight in view, the ninth under the caption](results/real/overhead-miss.jpg)
 
@@ -193,13 +194,17 @@ So don't mount the camera on the ceiling looking down. And until someone tests c
 
 ## Where it fails
 
-**Closer than 0.4 m.** I sent the same nine pairs through at smaller gaps. At 0.4 m the app caught all 9. At 0.3 m it caught 6, and with the two people touching, 7.
+**Closer than 0.4 m.** I sent the same nine pairs through at smaller gaps. At 0.4 m the app caught all 9, with 9 alerts. At 0.3 m it caught 6, with 6 alerts, and with the two people touching (0.25 m), 7, with 7 alerts.
 
 ![The same pair at three gaps, side by side. At 0.4 m the panel turns red: 1 ticket, 2 people. At 0.3 m and touching, only the taller person behind has a head box and the panel stays at 1 person](images/three-gaps.gif)
 
 *The person behind is 19 cm taller and covers the head in front. At 0.4 m the app finds both heads in 6 frames in a row, enough to follow the first one through. At 0.3 m it manages 4 scattered frames, and touching only 2.*
 
-**Long loose hair.** All six misses in the two rendered sets were followers with long hair. To check that it wasn't their clothes, I compared the same women in both sets: same body, same clothes, same walk.
+**A child on an adult's ticket.** The app can't tell that this is allowed. With a 144 cm person behind an adult it raised the alert 8 of 9 times; I haven't tested smaller children. I tried to tell children from adults by head size, but the height estimate was off by 17 cm (standard deviation), far too rough.
+
+**Someone who turns back while hidden.** The counter assumes a hidden head keeps going. If that person steps back out behind someone else, they are counted anyway. No test scene covers this.
+
+**Long loose hair.** All six misses in the two rendered sets were followers with long hair. To check that it wasn't their clothes, I compared the same women in both sets: same body, same clothes, same walk. Some people in front changed hair too.
 
 ![The same woman in a white top walks through the middle gate twice. Left, with a ponytail, her head has a box and the panel turns red. Right, with long loose hair, there is no box and the panel stays at 1 person](images/same-woman-two-hairstyles.gif)
 
@@ -210,16 +215,14 @@ So don't mount the camera on the ceiling looking down. And until someone tests c
 | Bob, ponytail or braid | 17 of 17 | 12 |
 | Long loose hair | 14 of 17 | 5 |
 
-In the main test it caught all 6 followers with a bob, but only 5 of 7 with long loose hair. A system that misses some people more than others isn't fair, so test it by hairstyle and publish that too. All hair in my scenes is dark, so I can't say how long fair hair does.
+In the main test it caught every follower with short hair (30), a ponytail (7), a bob (6) or a braid (4), but only 5 of 7 with long loose hair. A system that misses some people more than others isn't fair, so test it by hairstyle and publish that too. All hair in my scenes is dark, so I can't say how long fair hair does.
 
-**Someone who turns back while hidden.** The counter assumes a hidden head keeps going. If that person steps back out behind someone else, they are counted anyway. No test scene covers this.
-
-**A child on an adult's ticket.** The app can't tell that this is allowed, so it usually raises the alert: 8 of 9 times in the test. I tried to tell children from adults by head size, but the height estimate was off by 17 cm (standard deviation), far too rough.
+**Other ways past a gate.** I haven't tested jumping over, crawling under or walking in the wrong way.
 
 ## Make it yours
 
-- **Your footage:** the app reads MP4 files, not a live camera yet. Aim for 3.2 m up, 1.9 m before the gates, behind the walkers, with a field of view of about 84 degrees. Crop it square, as mine was (960 x 960): the app squeezes any other shape. Then set each lane's line in `lanes.json`, in pixels of the 640 x 640 frame, at head height.
-- **Your gates:** publish a message to `faregate/tap` for each accepted ticket.
+- **Your footage:** the app reads H.264 MP4 files, not a live camera yet. Aim for 3.2 m up, 1.9 m before the gates, behind the walkers, with a field of view of about 84 degrees. Crop it square, as mine was (960 x 960): the app squeezes any other shape. Save it as `samples/NAME/clip.mp4`, with no spaces in the name. Add a `lanes.json` with each lane's line at head height, in pixels of the 640 x 640 frame.
+- **Your gates:** publish a message to `faregate/tap` for each accepted ticket and run `./scripts/run_sample.sh NAME --reader`. That leaves out my simulated taps. The clip plays at its real speed, so tap in step with it. For a reader on another device, give Mosquitto a `listener` first: by default it accepts only the board itself.
 - **Before you trust it:** film staff walking through in pairs, with different hair, bags and gaps, and count the misses.
 
 ## Credits

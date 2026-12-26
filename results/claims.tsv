@@ -40,3 +40,9 @@ x31	3.1 people	measured	results/real/all.log	3.1 per 100	scripts/score_real.py o
 5of7	5 of 7	measured	results/test/pairs-heads_imsdk.log	long01: 5 of 7	scripts/score_app.py
 11of13	11 of 13	derived	results/test/pairs-heads_imsdk.log	-	bob 6 of 6 and long 5 of 7
 fov	84 degrees	derived	results/pass-marks.md	-	20 mm lens on a 36 mm sensor: 2 atan(18 / 20)
+al40	9 alerts	measured	results/test/gap-40-heads_imsdk.log	alarms 9	scripts/score_app.py, 0.4 m apart
+al30	6 alerts	measured	results/test/gap-30-heads_imsdk.log	alarms 6	scripts/score_app.py, 0.3 m apart
+al25	7 alerts	measured	results/test/gap-25-heads_imsdk.log	alarms 7	scripts/score_app.py, touching
+gap25	0.25 m	config	scripts/make_specs.py	0.4, 0.3 and 0.25 m	gap test
+m90	90 %	config	results/pass-marks.md	90 % of pairs counted as two	the mark for G2b
+close	0.6 m	config	results/pass-marks.md	0.6 m apart or less	what a close pair is in G2b
