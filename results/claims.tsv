@@ -1,6 +1,7 @@
 id	claim	kind	source	match	how
 h1	1 hour	estimate	-	-	my own run of the steps, 24 Dec 2026; the container download depends on the connection
-dl	4 GB	estimate	-	-	size of the qimsdk-python image; check with docker images on the board
+dl	1 GB	estimate	-	-	download size of qimsdk-python:2.1.0: its layers add up to 1,028,457,914 bytes in the registry's manifest, 28 Dec 2026
+disk	4 GB	estimate	-	-	size of the same image on disk: docker images on the board says 3.99 GB
 two	2 people	config	samples/two-on-one-ticket/taps.jsonl	-	what the scene shows: 1 ticket, 2 people
 g2a	52 of 54	measured	results/test/pairs-heads_imsdk.log	52 of 54	scripts/score_app.py, pairs-b to -g
 twin	50 of 54	measured	results/test/long-heads_imsdk.log	50 of 54	scripts/score_app.py, long-b to -g

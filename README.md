@@ -7,7 +7,7 @@ A camera counts heads, the gate counts tickets, and the app speaks up when they 
 **Software:** Qualcomm IMSDK 2.1 in Docker, Python, MQTT  
 **Model:** YOLOX-S body, head and hand detector, 8-bit, no training  
 **Difficulty:** Intermediate  
-**Time:** About 1 hour, most of it the 4 GB container download  
+**Time:** About 1 hour, most of it the 1 GB container download  
 **No board yet?** Step 1 replays my board run on any computer with Python 3  
 **Repository:** https://github.com/SamuelAlexander/dragonwing-fare-gate
 
@@ -103,7 +103,7 @@ Then, on the board:
 
    > **Gotcha:** the server sometimes refuses with error 429, too many requests. Wait a minute and run that line again. `ls -l /etc/cdi/qimsdk.json /etc/docker/env/qimsdk.env` must show both files.
 
-3. Get the container, about 4 GB, and this repository:
+3. Get the container (1 GB to download, 4 GB on disk) and this repository:
 
    ```bash
    sudo docker pull artifacts.codelinaro.org/iot-solutions-microservices/qimsdk-python:2.1.0
@@ -233,8 +233,8 @@ In the main test it caught every follower with short hair (30), a ponytail (7), 
 
 ## Make it yours
 
-- **Your footage:** the app reads H.264 MP4 files, not a live camera yet. Aim for 3.2 m up, 1.9 m before the gates, behind the walkers, with a field of view of about 84 degrees. Crop it square, as mine was (960 x 960): the app squeezes any other shape. Save it as `samples/NAME/clip.mp4`, with no spaces in the name. Add a `lanes.json` with each lane's line at head height, in pixels of the 640 x 640 frame.
-- **Your gates:** publish a message to `faregate/tap` for each accepted ticket and run `./scripts/run_sample.sh NAME --reader`. That leaves out my simulated taps. The clip plays at its real speed, so tap in step with it. For a reader on another device, give Mosquitto a `listener` first: by default it accepts only the board itself.
+- **Your footage:** the app reads H.264 MP4 files, not a live camera yet. Aim for 3.2 m up, 1.9 m before the gates, behind the walkers, with a field of view of about 84 degrees. Crop it square, as mine was (960 x 960): the app squeezes any other shape. Save it as `samples/NAME/clip.mp4`, with no spaces in the name. Add a `lanes.json` like the samples have: for each lane a `name`, a `line` at head height and `out`, a point on its exit side, in pixels of the 640 x 640 frame. Run it with `--reader` (next point), or add a `taps.jsonl` with the ticket times. If nothing prints, look in `runs/NAME/errors.log`.
+- **Your gates:** publish a message to `faregate/tap` for each accepted ticket and run `./scripts/run_sample.sh NAME --reader`. That leaves out my simulated taps. The clip plays at its real speed, so tap in step with it. By default Mosquitto accepts only the board itself. For a reader on another device, put `listener 1883` and `allow_anonymous true` on two lines in `/etc/mosquitto/conf.d/gate.conf` and restart Mosquitto. Anyone on the network can then send a ticket, so do this only on a closed test network.
 - **Before you trust it:** film staff walking through in pairs, with different hair, bags and gaps, and count the misses.
 
 ## Credits
