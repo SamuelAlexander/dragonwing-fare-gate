@@ -90,7 +90,7 @@ Then, on the board:
 1. Install Docker and the MQTT broker first: the container picks up the MQTT library when it starts.
 
    ```bash
-   sudo apt install docker.io mosquitto mosquitto-clients git curl
+   sudo apt update && sudo apt install docker.io qcom-fastrpc1 mosquitto mosquitto-clients git curl
    ```
 
 2. Add Qualcomm's device and environment files, which tell Docker how to reach the NPU, the GPU and the video codec:
